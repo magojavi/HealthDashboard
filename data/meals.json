@@ -391,5 +391,16 @@
 ["2026-11-28", "Cena", "Palta rellena de quinoa (compartida)", "1 porción", 70, 1.5, 5.5, 5, 0.2],
 ["2026-11-28", "Cena", "Mini empanada de carne", "1", 140, 5, 8, 12, 0.4],
 ["2026-11-28", "Cena", "Pisco sour", "1", 210, 0.5, 0, 15, 0],
-["2026-11-28", "Cena", "Extras cena (+25 % sobre lo estimado)", "", 102.5, 7.6, 5.0, 7.0, 0.5]
+["2026-11-28", "Cena", "Extras cena (+25 % sobre lo estimado)", "", 102.5, 7.6, 5.0, 7.0, 0.5],
+["2026-11-29", "Comida", "Fiambre de pollo casero", "1,5 de 6 pechugas (~250 g crudo)", 285, 58, 4, 0, 1.0],
+["2026-11-29", "Comida", "Huevos revueltos", "2 + 1 g aceite", 155, 12.5, 11, 1, 0.3],
+["2026-11-29", "Comida", "Puntarelle", "500 g", 100, 8, 1, 15, 0.2],
+["2026-11-29", "Comida", "Aliño (30 ml aceite, 30 ml vinagre, 10 g mostaza, 1 g sal), tomado ¾", "¾", 202, 0.5, 21.4, 0.8, 1.2],
+["2026-11-29", "Merienda", "Yogur griego 2 %", "250 g", 175, 17.5, 5, 10, 0.2],
+["2026-11-29", "Merienda", "Plátano", "160 g", 143, 1.7, 0.5, 35, 0],
+["2026-11-29", "Cena", "Queso de raclette", "5 sartencitas (~190 g)", 665, 44, 53, 0, 3.8],
+["2026-11-29", "Cena", "Patatas cocidas", "3 (~210 g)", 162, 4, 0.2, 36, 0],
+["2026-11-29", "Cena", "Pan blanco", "50 g", 132, 4, 1.5, 25, 0.6],
+["2026-11-29", "Cena", "Vino blanco", "2 copas", 240, 0, 0, 5, 0],
+["2026-11-29", "Cena", "Extras raclette (+40 % sobre lo estimado)", "", 479.6, 20.8, 21.9, 26.4, 1.8]
 ]
