@@ -402,5 +402,17 @@
 ["2026-11-29", "Cena", "Patatas cocidas", "3 (~210 g)", 162, 4, 0.2, 36, 0],
 ["2026-11-29", "Cena", "Pan blanco", "50 g", 132, 4, 1.5, 25, 0.6],
 ["2026-11-29", "Cena", "Vino blanco", "2 copas", 240, 0, 0, 5, 0],
-["2026-11-29", "Cena", "Extras raclette (+40 % sobre lo estimado)", "", 479.6, 20.8, 21.9, 26.4, 1.8]
+["2026-11-29", "Cena", "Extras raclette (+40 % sobre lo estimado)", "", 479.6, 20.8, 21.9, 26.4, 1.8],
+["2026-11-30", "Comida", "Ensalada EDEKA: lechuga", "500 g", 75, 6.5, 1, 10, 0.1],
+["2026-11-30", "Comida", "Ensalada EDEKA: atún", "100 g", 110, 25, 1, 0, 0.8],
+["2026-11-30", "Comida", "Ensalada EDEKA: huevo duro", "100 g (~2)", 155, 12.5, 10.5, 1, 0.3],
+["2026-11-30", "Comida", "Ensalada EDEKA: garbanzos", "100 g", 140, 7, 2.5, 20, 0.5],
+["2026-11-30", "Comida", "Aliño EDK", "1", 47, 0, 4.6, 0.5, 1.5],
+["2026-11-30", "Comida", "Plátano", "1", 105, 1.3, 0.3, 27, 0],
+["2026-11-30", "Cena", "Arroz cocido", "~250 g", 325, 6.5, 0.7, 70, 0],
+["2026-11-30", "Cena", "Fake chicken (proteína vegetal)", "~150 g", 250, 25, 10, 6, 2.0],
+["2026-11-30", "Cena", "Brócoli", "~250 g", 85, 7, 1, 10, 0.1],
+["2026-11-30", "Cena", "Salsa de soja Kikkoman baja en sal", "~15 g", 8, 1, 0, 0.5, 1.4],
+["2026-11-30", "Cena", "Aceite de oliva (estimado)", "~5 g", 45, 0, 5, 0, 0],
+["2026-11-30", "Cena", "Skyr sabor moca", "200 g", 140, 19, 0.4, 14, 0.2]
 ]
