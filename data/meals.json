@@ -429,5 +429,13 @@
 ["2026-12-01", "Cena", "Mejillones en lata", "1 lata (~70 g)", 110, 13, 5, 3, 1.0],
 ["2026-12-01", "Cena", "Pan blanco", "2 rebanadas (~60 g)", 160, 5, 1.5, 30, 0.7],
 ["2026-12-01", "Postre", "Yogur griego 2 %", "250 g", 175, 17.5, 5, 10, 0.2],
-["2026-12-01", "Postre", "Mango", "150 g", 90, 1.2, 0.6, 22, 0]
+["2026-12-01", "Postre", "Mango", "150 g", 90, 1.2, 0.6, 22, 0],
+["2026-12-02", "Comida", "M2 de Viet Village (arroz, pollo, verduras)", "1 plato", 735, 43, 15, 100, 3.5],
+["2026-12-02", "Comida", "Salsa de soja extra", "~15 g", 10, 1, 0, 1, 1.4],
+["2026-12-02", "Cena", "Kartoffelklöße", "4 (~350 g)", 385, 7, 1, 85, 2.5],
+["2026-12-02", "Cena", "Rotkohl", "300 g", 195, 3, 0.3, 42, 1.8],
+["2026-12-02", "Cena", "Ternera guisada", "~250 g", 475, 75, 18, 2, 1.5],
+["2026-12-02", "Cena", "Salsa del guiso (poca)", "~50 g", 40, 0.5, 2, 4, 0.6],
+["2026-12-02", "Postre", "Yogur griego 2 %", "250 g", 175, 17.5, 5, 10, 0.2],
+["2026-12-02", "Postre", "Plátano", "1 mediano", 105, 1.3, 0.3, 27, 0]
 ]
