@@ -440,9 +440,11 @@
 ["2026-12-03", "Comida", "Lele: nigiri de salmón", "2", 110, 6, 3, 14, 0.4],
 ["2026-12-03", "Comida", "Lele: rollo de salmón sin freír", "4 piezas", 140, 6, 4, 20, 0.6],
 ["2026-12-03", "Comida", "Extras Lele (+20 %, fritura)", "", 154.0, 5.6, 6.2, 18.8, 0.5],
-["2026-12-03", "Cena", "Hojas verdes (\"gotepeta\")", "300 g", 45, 3.9, 0.6, 6, 0.1],
 ["2026-12-03", "Cena", "Feta Patros leicht", "80 g", 176, 16, 12, 0.5, 2.2],
 ["2026-12-03", "Cena", "Cebolleta", "~50 g", 15, 0.5, 0, 3, 0],
 ["2026-12-03", "Cena", "Ensalada habitual grande con tomate y aliño habitual", "1", 260, 14, 10, 27, 2.6],
-["2026-12-03", "Cena", "Skyr sabor moca", "200 g", 140, 19, 0.4, 14, 0.2]
+["2026-12-03", "Cena", "Skyr sabor moca", "200 g", 140, 19, 0.4, 14, 0.2],
+["2026-12-03", "Cena", "Remolacha cocida", "300 g", 129, 4.8, 0.5, 26, 0.3],
+["2026-12-03", "Cena", "Vinagre (ensalada de remolacha)", "30 g", 6, 0, 0, 0.2, 0],
+["2026-12-03", "Cena", "Aceite de oliva (ensalada de remolacha)", "5 g", 45, 0, 5, 0, 0]
 ]
