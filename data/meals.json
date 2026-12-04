@@ -435,5 +435,14 @@
 ["2026-12-02", "Cena", "Kartoffelklöße", "4 (~350 g)", 385, 7, 1, 85, 2.5],
 ["2026-12-02", "Cena", "Rotkohl", "300 g", 195, 3, 0.3, 42, 1.8],
 ["2026-12-02", "Cena", "Ternera guisada", "~250 g", 475, 75, 18, 2, 1.5],
-["2026-12-02", "Cena", "Salsa del guiso (poca)", "~50 g", 40, 0.5, 2, 4, 0.6]
+["2026-12-02", "Cena", "Salsa del guiso (poca)", "~50 g", 40, 0.5, 2, 4, 0.6],
+["2026-12-03", "Comida", "Lele: rollo frito de salmón", "8 piezas", 520, 16, 24, 60, 1.6],
+["2026-12-03", "Comida", "Lele: nigiri de salmón", "2", 110, 6, 3, 14, 0.4],
+["2026-12-03", "Comida", "Lele: rollo de salmón sin freír", "4 piezas", 140, 6, 4, 20, 0.6],
+["2026-12-03", "Comida", "Extras Lele (+20 %, fritura)", "", 154.0, 5.6, 6.2, 18.8, 0.5],
+["2026-12-03", "Cena", "Rúcula", "300 g", 75, 7.8, 2, 6, 0.1],
+["2026-12-03", "Cena", "Feta Patros leicht", "80 g", 176, 16, 12, 0.5, 2.2],
+["2026-12-03", "Cena", "Cebolleta", "~50 g", 15, 0.5, 0, 3, 0],
+["2026-12-03", "Cena", "Ensalada habitual grande con tomate y aliño habitual", "1", 260, 14, 10, 27, 2.6],
+["2026-12-03", "Cena", "Skyr sabor moca", "200 g", 140, 19, 0.4, 14, 0.2]
 ]
