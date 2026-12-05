@@ -457,5 +457,15 @@
 ["2026-12-04", "Cena", "Gorgonzola en la pasta", "20 g", 70, 3.8, 6, 0, 0.4],
 ["2026-12-04", "Cena", "Ensalada pequeña con aliño", "1", 70, 1, 5, 4, 0.5],
 ["2026-12-04", "Cena", "Pan de pita", "150 g", 413, 13.5, 1.8, 83, 1.5],
-["2026-12-04", "Cena", "Gorgonzola light", "50 g", 130, 10, 9.5, 0, 0.8]
+["2026-12-04", "Cena", "Gorgonzola light", "50 g", 130, 10, 9.5, 0, 0.8],
+["2026-12-05", "Comida", "Lentejas guisadas sin chorizo", "1 plato (~350 g)", 380, 22, 8, 55, 2.0],
+["2026-12-05", "Comida", "Pan sirio", "120 g", 330, 11, 1.4, 66, 1.2],
+["2026-12-05", "Comida", "Queso Moliterno (36 % grasa)", "30 g", 120, 7.5, 10.8, 0.5, 0.6],
+["2026-12-05", "Merienda", "Anacardos", "20 (~30 g)", 165, 5.5, 13, 9, 0],
+["2026-12-05", "Merienda", "Zanahorias", "3 (~200 g)", 80, 2, 0.5, 16, 0.2],
+["2026-12-05", "Merienda", "Cerveza sin alcohol", "1,5 L", 375, 3, 0, 80, 0],
+["2026-12-05", "Cena", "Ensalada habitual con aliño habitual", "1 grande", 260, 14, 10, 27, 2.6],
+["2026-12-05", "Cena", "Tortilla francesa (2 huevos + 3 claras, 3 g aceite)", "1", 232, 23.5, 13.5, 1, 0.6],
+["2026-12-05", "Postre", "Yogur griego 2 %", "250 g", 175, 17.5, 5, 10, 0.2],
+["2026-12-05", "Postre", "Plátano", "1", 105, 1.3, 0.3, 27, 0]
 ]
