@@ -1,1147 +1,1412 @@
 {
- "routines": [
-  {
-   "title": "Día 1 v2",
-   "notes": "Mixta: 5 dinámicos + 6 máquinas + plancha. 8–12 reps (KB 8–15), sube peso tras 3×12. Tras curar la hemorroide: step-up → cargada y press (KB).",
-   "exercises": [
+  "routines": [
     {
-     "match": [
-      "Halo con pesa rusa"
-     ],
-     "rest_seconds": 60,
-     "notes": "KB 8–15: busca 3×15 antes de subir",
-     "sets": [
-      {
-       "weight_kg": 16,
-       "reps": 12
-      },
-      {
-       "weight_kg": 16,
-       "reps": 12
-      },
-      {
-       "weight_kg": 16,
-       "reps": 12
-      }
-     ]
-    },
-    {
-     "match": [
-      "Curl + Press de Hombros (Mancuerna)",
-      "Curl y Press (Mancuerna)",
-      "Dumbbell Curl to Press",
-      "Curl to Press (Dumbbell)",
-      "Bicep Curl to Shoulder Press"
-     ],
-     "custom": {
-      "title": "Curl + Press de Hombros (Mancuerna)",
-      "exercise_type": "weight_reps",
-      "equipment_category": "dumbbell",
-      "muscle_group": "shoulders",
-      "other_muscles": [
-       "biceps",
-       "triceps"
+      "title": "Día 1 v2",
+      "notes": "Mixta: 5 dinámicos + 6 máquinas + plancha. 8–12 reps (KB 8–15), sube peso tras 3×12. Tras curar la hemorroide: step-up → cargada y press (KB).",
+      "exercises": [
+        {
+          "match": [
+            "Halo con pesa rusa"
+          ],
+          "rest_seconds": 60,
+          "notes": "KB 8–15: busca 3×15 antes de subir",
+          "sets": [
+            {
+              "weight_kg": 16,
+              "reps": 12
+            },
+            {
+              "weight_kg": 16,
+              "reps": 12
+            },
+            {
+              "weight_kg": 16,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Curl + Press de Hombros (Mancuerna)",
+            "Curl y Press (Mancuerna)",
+            "Dumbbell Curl to Press",
+            "Curl to Press (Dumbbell)",
+            "Bicep Curl to Shoulder Press"
+          ],
+          "custom": {
+            "title": "Curl + Press de Hombros (Mancuerna)",
+            "exercise_type": "weight_reps",
+            "equipment_category": "dumbbell",
+            "muscle_group": "shoulders",
+            "other_muscles": [
+              "biceps",
+              "triceps"
+            ]
+          },
+          "rest_seconds": 90,
+          "notes": "12 kg por mancuerna; 3×12 → 14 kg",
+          "sets": [
+            {
+              "weight_kg": 12,
+              "reps": 12
+            },
+            {
+              "weight_kg": 12,
+              "reps": 12
+            },
+            {
+              "weight_kg": 12,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Flexiones",
+            "Flexión",
+            "Push Up",
+            "Push Ups"
+          ],
+          "custom": {
+            "title": "Flexiones",
+            "exercise_type": "bodyweight_reps",
+            "equipment_category": "none",
+            "muscle_group": "chest",
+            "other_muscles": [
+              "triceps",
+              "shoulders"
+            ]
+          },
+          "rest_seconds": 60,
+          "notes": "Máx. reps con técnica limpia",
+          "sets": [
+            {
+              "reps": 8
+            },
+            {
+              "reps": 8
+            },
+            {
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "match": [
+            "Remo Invertido en Anillas",
+            "Remo en Anillas",
+            "Ring Row",
+            "Inverted Row",
+            "Remo Invertido"
+          ],
+          "custom": {
+            "title": "Remo Invertido en Anillas",
+            "exercise_type": "bodyweight_reps",
+            "equipment_category": "suspension",
+            "muscle_group": "upper_back",
+            "other_muscles": [
+              "lats",
+              "biceps"
+            ]
+          },
+          "rest_seconds": 90,
+          "notes": "10–12 reps; más horizontal = más difícil",
+          "sets": [
+            {
+              "reps": 10
+            },
+            {
+              "reps": 10
+            },
+            {
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "match": [
+            "Step Up al Banco (Mancuerna)",
+            "Subida al Banco (Mancuerna)",
+            "Step Up (Dumbbell)",
+            "Dumbbell Step Up",
+            "Step Up"
+          ],
+          "custom": {
+            "title": "Step Up al Banco (Mancuerna)",
+            "exercise_type": "weight_reps",
+            "equipment_category": "dumbbell",
+            "muscle_group": "quadriceps",
+            "other_muscles": [
+              "glutes",
+              "hamstrings"
+            ]
+          },
+          "rest_seconds": 90,
+          "notes": "12 kg por mancuerna, 12 por pierna",
+          "sets": [
+            {
+              "weight_kg": 12,
+              "reps": 12
+            },
+            {
+              "weight_kg": 12,
+              "reps": 12
+            },
+            {
+              "weight_kg": 12,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Press de Piernas Sentado"
+          ],
+          "rest_seconds": 120,
+          "notes": "",
+          "sets": [
+            {
+              "weight_kg": 170,
+              "reps": 12
+            },
+            {
+              "weight_kg": 170,
+              "reps": 12
+            },
+            {
+              "weight_kg": 170,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Press de Pecho (Máquina)"
+          ],
+          "rest_seconds": 120,
+          "notes": "",
+          "sets": [
+            {
+              "weight_kg": 50,
+              "reps": 12
+            },
+            {
+              "weight_kg": 50,
+              "reps": 12
+            },
+            {
+              "weight_kg": 50,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Remo Iso-Lateral"
+          ],
+          "rest_seconds": 120,
+          "notes": "",
+          "sets": [
+            {
+              "weight_kg": 55,
+              "reps": 12
+            },
+            {
+              "weight_kg": 55,
+              "reps": 12
+            },
+            {
+              "weight_kg": 55,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Jalón al Pecho (Máquina)"
+          ],
+          "rest_seconds": 90,
+          "notes": "",
+          "sets": [
+            {
+              "weight_kg": 70,
+              "reps": 12
+            },
+            {
+              "weight_kg": 70,
+              "reps": 12
+            },
+            {
+              "weight_kg": 70,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Curl de Piernas Acostado (Máquina)"
+          ],
+          "rest_seconds": 60,
+          "notes": "",
+          "sets": [
+            {
+              "weight_kg": 45,
+              "reps": 12
+            },
+            {
+              "weight_kg": 45,
+              "reps": 12
+            },
+            {
+              "weight_kg": 45,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Extensión de tríceps por encima de la cabeza (cable)"
+          ],
+          "rest_seconds": 60,
+          "notes": "",
+          "sets": [
+            {
+              "weight_kg": 25,
+              "reps": 12
+            },
+            {
+              "weight_kg": 25,
+              "reps": 12
+            },
+            {
+              "weight_kg": 25,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Plancha",
+            "Plank"
+          ],
+          "custom": {
+            "title": "Plancha",
+            "exercise_type": "duration",
+            "equipment_category": "none",
+            "muscle_group": "abdominals",
+            "other_muscles": []
+          },
+          "rest_seconds": 60,
+          "notes": "60 s",
+          "sets": [
+            {
+              "duration_seconds": 60
+            },
+            {
+              "duration_seconds": 60
+            },
+            {
+              "duration_seconds": 60
+            }
+          ]
+        }
       ]
-     },
-     "rest_seconds": 90,
-     "notes": "12 kg por mancuerna; 3×12 → 14 kg",
-     "sets": [
-      {
-       "weight_kg": 12,
-       "reps": 12
-      },
-      {
-       "weight_kg": 12,
-       "reps": 12
-      },
-      {
-       "weight_kg": 12,
-       "reps": 12
-      }
-     ]
     },
     {
-     "match": [
-      "Flexiones",
-      "Flexión",
-      "Push Up",
-      "Push Ups"
-     ],
-     "custom": {
-      "title": "Flexiones",
-      "exercise_type": "bodyweight_reps",
-      "equipment_category": "none",
-      "muscle_group": "chest",
-      "other_muscles": [
-       "triceps",
-       "shoulders"
+      "title": "Día 2 v2",
+      "notes": "Mixta: 4 dinámicos + 6 máquinas + plancha. 8–12 reps (KB 8–15), sube peso tras 3×12. Tras curar la hemorroide: halo → swing.",
+      "exercises": [
+        {
+          "match": [
+            "Press de Hombros Alterno (Pesa Rusa)",
+            "Press de Hombros (Pesa Rusa)",
+            "Kettlebell Shoulder Press",
+            "Single Arm Kettlebell Press"
+          ],
+          "custom": {
+            "title": "Press de Hombros Alterno (Pesa Rusa)",
+            "exercise_type": "weight_reps",
+            "equipment_category": "kettlebell",
+            "muscle_group": "shoulders",
+            "other_muscles": [
+              "triceps",
+              "abdominals"
+            ]
+          },
+          "rest_seconds": 90,
+          "notes": "De pie, 12 kg, 10 por lado",
+          "sets": [
+            {
+              "weight_kg": 12,
+              "reps": 10
+            },
+            {
+              "weight_kg": 12,
+              "reps": 10
+            },
+            {
+              "weight_kg": 12,
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "match": [
+            "Halo con pesa rusa",
+            "Halo con Pesa Rusa",
+            "Kettlebell Halo"
+          ],
+          "rest_seconds": 60,
+          "notes": "",
+          "sets": [
+            {
+              "weight_kg": 14,
+              "reps": 12
+            },
+            {
+              "weight_kg": 14,
+              "reps": 12
+            },
+            {
+              "weight_kg": 14,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Zancada Inversa (Mancuerna)",
+            "Zancada hacia Atrás (Mancuerna)",
+            "Reverse Lunge (Dumbbell)",
+            "Dumbbell Reverse Lunge"
+          ],
+          "custom": {
+            "title": "Zancada Inversa (Mancuerna)",
+            "exercise_type": "weight_reps",
+            "equipment_category": "dumbbell",
+            "muscle_group": "quadriceps",
+            "other_muscles": [
+              "glutes",
+              "hamstrings"
+            ]
+          },
+          "rest_seconds": 90,
+          "notes": "8 kg por mancuerna, 10 por pierna",
+          "sets": [
+            {
+              "weight_kg": 8,
+              "reps": 10
+            },
+            {
+              "weight_kg": 8,
+              "reps": 10
+            },
+            {
+              "weight_kg": 8,
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "match": [
+            "Peso Rumano + Remo"
+          ],
+          "custom": {
+            "title": "Peso Rumano + Remo",
+            "exercise_type": "weight_reps",
+            "equipment_category": "barbell",
+            "muscle_group": "hamstrings",
+            "other_muscles": [
+              "upper_back",
+              "glutes",
+              "lower_back"
+            ]
+          },
+          "rest_seconds": 90,
+          "notes": "Barra 25 kg; sin Valsalva, espalda neutra",
+          "sets": [
+            {
+              "weight_kg": 25,
+              "reps": 10
+            },
+            {
+              "weight_kg": 25,
+              "reps": 10
+            },
+            {
+              "weight_kg": 25,
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "match": [
+            "Aperturas (Máquina)"
+          ],
+          "rest_seconds": 90,
+          "notes": "",
+          "sets": [
+            {
+              "weight_kg": 50,
+              "reps": 12
+            },
+            {
+              "weight_kg": 50,
+              "reps": 12
+            },
+            {
+              "weight_kg": 50,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Extensión de Pierna"
+          ],
+          "rest_seconds": 90,
+          "notes": "",
+          "sets": [
+            {
+              "weight_kg": 65,
+              "reps": 12
+            },
+            {
+              "weight_kg": 65,
+              "reps": 12
+            },
+            {
+              "weight_kg": 65,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Remo Sentado (Máquina)"
+          ],
+          "rest_seconds": 90,
+          "notes": "",
+          "sets": [
+            {
+              "weight_kg": 45,
+              "reps": 12
+            },
+            {
+              "weight_kg": 45,
+              "reps": 12
+            },
+            {
+              "weight_kg": 45,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Curl predicador (máquina)"
+          ],
+          "rest_seconds": 60,
+          "notes": "",
+          "sets": [
+            {
+              "weight_kg": 40,
+              "reps": 12
+            },
+            {
+              "weight_kg": 40,
+              "reps": 12
+            },
+            {
+              "weight_kg": 40,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Elevación Lateral (Máquina)"
+          ],
+          "rest_seconds": 60,
+          "notes": "",
+          "sets": [
+            {
+              "weight_kg": 35,
+              "reps": 12
+            },
+            {
+              "weight_kg": 35,
+              "reps": 12
+            },
+            {
+              "weight_kg": 35,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Extensión de Espalda (Hiperextensión con peso)"
+          ],
+          "rest_seconds": 60,
+          "notes": "Fijo 15 kg",
+          "sets": [
+            {
+              "weight_kg": 15,
+              "reps": 12
+            },
+            {
+              "weight_kg": 15,
+              "reps": 12
+            },
+            {
+              "weight_kg": 15,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Plancha",
+            "Plank"
+          ],
+          "custom": {
+            "title": "Plancha",
+            "exercise_type": "duration",
+            "equipment_category": "none",
+            "muscle_group": "abdominals",
+            "other_muscles": []
+          },
+          "rest_seconds": 60,
+          "notes": "45–60 s",
+          "sets": [
+            {
+              "duration_seconds": 45
+            },
+            {
+              "duration_seconds": 45
+            },
+            {
+              "duration_seconds": 45
+            }
+          ]
+        }
       ]
-     },
-     "rest_seconds": 60,
-     "notes": "Máx. reps con técnica limpia",
-     "sets": [
-      {
-       "reps": 8
-      },
-      {
-       "reps": 8
-      },
-      {
-       "reps": 8
-      }
-     ]
     },
     {
-     "match": [
-      "Remo Invertido en Anillas",
-      "Remo en Anillas",
-      "Ring Row",
-      "Inverted Row",
-      "Remo Invertido"
-     ],
-     "custom": {
-      "title": "Remo Invertido en Anillas",
-      "exercise_type": "bodyweight_reps",
-      "equipment_category": "suspension",
-      "muscle_group": "upper_back",
-      "other_muscles": [
-       "lats",
-       "biceps"
+      "title": "Día 1 v3",
+      "notes": "Patrones: una pierna + tirar + empujar + bisagra a una pierna + máquinas pesadas + core. 8–12 reps (KB 8–15), sube peso tras 3×12. Cuello neutro, hombros abajo. Desde enero: añadir 5 min de pliometría al inicio (pogo jumps, skipping).",
+      "exercises": [
+        {
+          "match": [
+            "Sentadilla Búlgara (Mancuerna)",
+            "Bulgarian Split Squat (Dumbbell)",
+            "Dumbbell Bulgarian Split Squat",
+            "Bulgarian Split Squat"
+          ],
+          "rest_seconds": 90,
+          "notes": "8 kg por mancuerna, 10 por pierna; pie trasero en el banco",
+          "sets": [
+            {
+              "weight_kg": 8,
+              "reps": 10
+            },
+            {
+              "weight_kg": 8,
+              "reps": 10
+            },
+            {
+              "weight_kg": 8,
+              "reps": 10
+            }
+          ],
+          "custom": {
+            "title": "Sentadilla Búlgara (Mancuerna)",
+            "exercise_type": "weight_reps",
+            "equipment_category": "dumbbell",
+            "muscle_group": "quadriceps",
+            "other_muscles": [
+              "glutes",
+              "hamstrings"
+            ]
+          }
+        },
+        {
+          "match": [
+            "Remo Invertido en Anillas",
+            "Remo Invertido",
+            "Inverted Row",
+            "Ring Row"
+          ],
+          "rest_seconds": 90,
+          "notes": "Más horizontal = más difícil. Objetivo: dominada asistida",
+          "sets": [
+            {
+              "reps": 10
+            },
+            {
+              "reps": 10
+            },
+            {
+              "reps": 10
+            }
+          ],
+          "custom": {
+            "title": "Remo Invertido en Anillas",
+            "exercise_type": "bodyweight_reps",
+            "equipment_category": "suspension",
+            "muscle_group": "upper_back",
+            "other_muscles": [
+              "lats",
+              "biceps"
+            ]
+          }
+        },
+        {
+          "match": [
+            "Flexiones",
+            "Push Up"
+          ],
+          "rest_seconds": 60,
+          "notes": "Si molesta el cuello, sáltalo. Progresión: pies elevados",
+          "sets": [
+            {
+              "reps": 8
+            },
+            {
+              "reps": 8
+            },
+            {
+              "reps": 8
+            }
+          ],
+          "custom": {
+            "title": "Flexiones",
+            "exercise_type": "bodyweight_reps",
+            "equipment_category": "none",
+            "muscle_group": "chest",
+            "other_muscles": [
+              "triceps",
+              "shoulders"
+            ]
+          }
+        },
+        {
+          "match": [
+            "Peso Muerto Rumano a una Pierna (Pesa Rusa)",
+            "Single Leg Romanian Deadlift (Kettlebell)",
+            "Single Leg Romanian Deadlift (Dumbbell)",
+            "Single Leg Romanian Deadlift"
+          ],
+          "rest_seconds": 90,
+          "notes": "KB 12 kg en la mano contraria a la pierna de apoyo; espalda neutra",
+          "sets": [
+            {
+              "weight_kg": 12,
+              "reps": 10
+            },
+            {
+              "weight_kg": 12,
+              "reps": 10
+            },
+            {
+              "weight_kg": 12,
+              "reps": 10
+            }
+          ],
+          "custom": {
+            "title": "Peso Muerto Rumano a una Pierna (Pesa Rusa)",
+            "exercise_type": "weight_reps",
+            "equipment_category": "kettlebell",
+            "muscle_group": "hamstrings",
+            "other_muscles": [
+              "glutes",
+              "lower_back"
+            ]
+          }
+        },
+        {
+          "match": [
+            "Press de Piernas Sentado"
+          ],
+          "rest_seconds": 120,
+          "notes": "",
+          "sets": [
+            {
+              "weight_kg": 170,
+              "reps": 12
+            },
+            {
+              "weight_kg": 170,
+              "reps": 12
+            },
+            {
+              "weight_kg": 170,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Press de Pecho (Máquina)"
+          ],
+          "rest_seconds": 120,
+          "notes": "",
+          "sets": [
+            {
+              "weight_kg": 50,
+              "reps": 12
+            },
+            {
+              "weight_kg": 50,
+              "reps": 12
+            },
+            {
+              "weight_kg": 50,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Jalón al Pecho (Máquina)"
+          ],
+          "rest_seconds": 90,
+          "notes": "Baja los omóplatos antes de tirar",
+          "sets": [
+            {
+              "weight_kg": 70,
+              "reps": 12
+            },
+            {
+              "weight_kg": 70,
+              "reps": 12
+            },
+            {
+              "weight_kg": 70,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Curl de Piernas Acostado (Máquina)"
+          ],
+          "rest_seconds": 60,
+          "notes": "",
+          "sets": [
+            {
+              "weight_kg": 45,
+              "reps": 12
+            },
+            {
+              "weight_kg": 45,
+              "reps": 12
+            },
+            {
+              "weight_kg": 45,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Extensión de tríceps por encima de la cabeza (cable)"
+          ],
+          "rest_seconds": 60,
+          "notes": "",
+          "sets": [
+            {
+              "weight_kg": 25,
+              "reps": 12
+            },
+            {
+              "weight_kg": 25,
+              "reps": 12
+            },
+            {
+              "weight_kg": 25,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Dead Bug",
+            "Bicho Muerto"
+          ],
+          "rest_seconds": 60,
+          "notes": "10 por lado, lumbar pegada al suelo",
+          "sets": [
+            {
+              "reps": 10
+            },
+            {
+              "reps": 10
+            },
+            {
+              "reps": 10
+            }
+          ],
+          "custom": {
+            "title": "Dead Bug",
+            "exercise_type": "bodyweight_reps",
+            "equipment_category": "none",
+            "muscle_group": "abdominals",
+            "other_muscles": []
+          }
+        }
       ]
-     },
-     "rest_seconds": 90,
-     "notes": "10–12 reps; más horizontal = más difícil",
-     "sets": [
-      {
-       "reps": 10
-      },
-      {
-       "reps": 10
-      },
-      {
-       "reps": 10
-      }
-     ]
     },
     {
-     "match": [
-      "Step Up al Banco (Mancuerna)",
-      "Subida al Banco (Mancuerna)",
-      "Step Up (Dumbbell)",
-      "Dumbbell Step Up",
-      "Step Up"
-     ],
-     "custom": {
-      "title": "Step Up al Banco (Mancuerna)",
-      "exercise_type": "weight_reps",
-      "equipment_category": "dumbbell",
-      "muscle_group": "quadriceps",
-      "other_muscles": [
-       "glutes",
-       "hamstrings"
+      "title": "Día 2 v3",
+      "notes": "Patrones: sentadilla + empuje en diagonal + zancada + bisagra + máquinas + escápulas + antirrotación. Tras curar la hemorroide: añadir swing KB. Desde enero: 5 min de pliometría al inicio.",
+      "exercises": [
+        {
+          "match": [
+            "Sentadilla Goblet (Pesa Rusa)",
+            "Goblet Squat (Kettlebell)",
+            "Goblet Squat"
+          ],
+          "rest_seconds": 90,
+          "notes": "KB pegada al pecho, codos abajo, sin encoger hombros",
+          "sets": [
+            {
+              "weight_kg": 16,
+              "reps": 10
+            },
+            {
+              "weight_kg": 16,
+              "reps": 10
+            },
+            {
+              "weight_kg": 16,
+              "reps": 10
+            }
+          ],
+          "custom": {
+            "title": "Sentadilla Goblet (Pesa Rusa)",
+            "exercise_type": "weight_reps",
+            "equipment_category": "kettlebell",
+            "muscle_group": "quadriceps",
+            "other_muscles": [
+              "glutes",
+              "abdominals"
+            ]
+          }
+        },
+        {
+          "match": [
+            "Single Arm Landmine Press (Barbell)",
+            "Press Landmine a una Mano",
+            "Single Arm Landmine Press",
+            "Landmine Press"
+          ],
+          "rest_seconds": 90,
+          "notes": "Ligero, 10 por lado. Sin landmine: press inclinado mancuernas agarre neutro",
+          "sets": [
+            {
+              "weight_kg": 10,
+              "reps": 10
+            },
+            {
+              "weight_kg": 10,
+              "reps": 10
+            },
+            {
+              "weight_kg": 10,
+              "reps": 10
+            }
+          ],
+          "custom": {
+            "title": "Press Landmine a una Mano",
+            "exercise_type": "weight_reps",
+            "equipment_category": "barbell",
+            "muscle_group": "shoulders",
+            "other_muscles": [
+              "chest",
+              "triceps"
+            ]
+          }
+        },
+        {
+          "match": [
+            "Zancada Inversa (Mancuerna)",
+            "Reverse Lunge (Dumbbell)"
+          ],
+          "rest_seconds": 90,
+          "notes": "8 kg por mancuerna, 10 por pierna",
+          "sets": [
+            {
+              "weight_kg": 8,
+              "reps": 10
+            },
+            {
+              "weight_kg": 8,
+              "reps": 10
+            },
+            {
+              "weight_kg": 8,
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "match": [
+            "Peso Rumano + Remo"
+          ],
+          "rest_seconds": 90,
+          "notes": "Mirando al suelo, sin encoger",
+          "sets": [
+            {
+              "weight_kg": 20,
+              "reps": 10
+            },
+            {
+              "weight_kg": 20,
+              "reps": 10
+            },
+            {
+              "weight_kg": 20,
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "match": [
+            "Extensión de Pierna"
+          ],
+          "rest_seconds": 90,
+          "notes": "",
+          "sets": [
+            {
+              "weight_kg": 65,
+              "reps": 12
+            },
+            {
+              "weight_kg": 65,
+              "reps": 12
+            },
+            {
+              "weight_kg": 65,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Remo Sentado (Máquina)"
+          ],
+          "rest_seconds": 90,
+          "notes": "Omóplatos abajo y atrás",
+          "sets": [
+            {
+              "weight_kg": 45,
+              "reps": 12
+            },
+            {
+              "weight_kg": 45,
+              "reps": 12
+            },
+            {
+              "weight_kg": 45,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Aperturas (Máquina)"
+          ],
+          "rest_seconds": 90,
+          "notes": "",
+          "sets": [
+            {
+              "weight_kg": 50,
+              "reps": 12
+            },
+            {
+              "weight_kg": 50,
+              "reps": 12
+            },
+            {
+              "weight_kg": 50,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Face Pull",
+            "Face Pull (Cable)",
+            "Jalón a la Cara"
+          ],
+          "rest_seconds": 60,
+          "notes": "Ligero, codos altos, sin encoger",
+          "sets": [
+            {
+              "weight_kg": 15,
+              "reps": 15
+            },
+            {
+              "weight_kg": 15,
+              "reps": 15
+            },
+            {
+              "weight_kg": 15,
+              "reps": 15
+            }
+          ],
+          "custom": {
+            "title": "Face Pull",
+            "exercise_type": "weight_reps",
+            "equipment_category": "machine",
+            "muscle_group": "shoulders",
+            "other_muscles": [
+              "upper_back",
+              "traps"
+            ]
+          }
+        },
+        {
+          "match": [
+            "Curl predicador (máquina)"
+          ],
+          "rest_seconds": 60,
+          "notes": "",
+          "sets": [
+            {
+              "weight_kg": 40,
+              "reps": 12
+            },
+            {
+              "weight_kg": 40,
+              "reps": 12
+            },
+            {
+              "weight_kg": 40,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Extensión de Espalda (Hiperextensión con peso)"
+          ],
+          "rest_seconds": 60,
+          "notes": "Fijo 15 kg",
+          "sets": [
+            {
+              "weight_kg": 15,
+              "reps": 12
+            },
+            {
+              "weight_kg": 15,
+              "reps": 12
+            },
+            {
+              "weight_kg": 15,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Cable Core Pallof Press",
+            "Press Pallof",
+            "Pallof Press",
+            "Pallof Press (Cable)"
+          ],
+          "rest_seconds": 60,
+          "notes": "10 por lado; aguanta 2 s con brazos estirados",
+          "sets": [
+            {
+              "weight_kg": 10,
+              "reps": 10
+            },
+            {
+              "weight_kg": 10,
+              "reps": 10
+            },
+            {
+              "weight_kg": 10,
+              "reps": 10
+            }
+          ],
+          "custom": {
+            "title": "Press Pallof",
+            "exercise_type": "weight_reps",
+            "equipment_category": "machine",
+            "muscle_group": "abdominals",
+            "other_muscles": []
+          }
+        }
       ]
-     },
-     "rest_seconds": 90,
-     "notes": "12 kg por mancuerna, 12 por pierna",
-     "sets": [
-      {
-       "weight_kg": 12,
-       "reps": 12
-      },
-      {
-       "weight_kg": 12,
-       "reps": 12
-      },
-      {
-       "weight_kg": 12,
-       "reps": 12
-      }
-     ]
     },
     {
-     "match": [
-      "Press de Piernas Sentado"
-     ],
-     "rest_seconds": 120,
-     "notes": "",
-     "sets": [
-      {
-       "weight_kg": 170,
-       "reps": 12
-      },
-      {
-       "weight_kg": 170,
-       "reps": 12
-      },
-      {
-       "weight_kg": 170,
-       "reps": 12
-      }
-     ]
-    },
-    {
-     "match": [
-      "Press de Pecho (Máquina)"
-     ],
-     "rest_seconds": 120,
-     "notes": "",
-     "sets": [
-      {
-       "weight_kg": 50,
-       "reps": 12
-      },
-      {
-       "weight_kg": 50,
-       "reps": 12
-      },
-      {
-       "weight_kg": 50,
-       "reps": 12
-      }
-     ]
-    },
-    {
-     "match": [
-      "Remo Iso-Lateral"
-     ],
-     "rest_seconds": 120,
-     "notes": "",
-     "sets": [
-      {
-       "weight_kg": 55,
-       "reps": 12
-      },
-      {
-       "weight_kg": 55,
-       "reps": 12
-      },
-      {
-       "weight_kg": 55,
-       "reps": 12
-      }
-     ]
-    },
-    {
-     "match": [
-      "Jalón al Pecho (Máquina)"
-     ],
-     "rest_seconds": 90,
-     "notes": "",
-     "sets": [
-      {
-       "weight_kg": 70,
-       "reps": 12
-      },
-      {
-       "weight_kg": 70,
-       "reps": 12
-      },
-      {
-       "weight_kg": 70,
-       "reps": 12
-      }
-     ]
-    },
-    {
-     "match": [
-      "Curl de Piernas Acostado (Máquina)"
-     ],
-     "rest_seconds": 60,
-     "notes": "",
-     "sets": [
-      {
-       "weight_kg": 45,
-       "reps": 12
-      },
-      {
-       "weight_kg": 45,
-       "reps": 12
-      },
-      {
-       "weight_kg": 45,
-       "reps": 12
-      }
-     ]
-    },
-    {
-     "match": [
-      "Extensión de tríceps por encima de la cabeza (cable)"
-     ],
-     "rest_seconds": 60,
-     "notes": "",
-     "sets": [
-      {
-       "weight_kg": 25,
-       "reps": 12
-      },
-      {
-       "weight_kg": 25,
-       "reps": 12
-      },
-      {
-       "weight_kg": 25,
-       "reps": 12
-      }
-     ]
-    },
-    {
-     "match": [
-      "Plancha",
-      "Plank"
-     ],
-     "custom": {
-      "title": "Plancha",
-      "exercise_type": "duration",
-      "equipment_category": "none",
-      "muscle_group": "abdominals",
-      "other_muscles": []
-     },
-     "rest_seconds": 60,
-     "notes": "60 s",
-     "sets": [
-      {
-       "duration_seconds": 60
-      },
-      {
-       "duration_seconds": 60
-      },
-      {
-       "duration_seconds": 60
-      }
-     ]
+      "title": "Día 2 v3 – sin cuello",
+      "notes": "Versión temporal mientras moleste el cuello (trapecio/angular derecho). Nada colgando de las manos, nada por encima de la cabeza, hombros siempre abajo. Si algo molesta >2/10, quítalo. Volver a Día 2 v3 cuando esté en 0–1/10.",
+      "exercises": [
+        {
+          "match": [
+            "Sentadilla Goblet (Pesa Rusa)",
+            "Goblet Squat (Kettlebell)",
+            "Goblet Squat"
+          ],
+          "rest_seconds": 90,
+          "notes": "KB pegada al pecho, codos abajo, sin encoger hombros",
+          "sets": [
+            {
+              "weight_kg": 16,
+              "reps": 10
+            },
+            {
+              "weight_kg": 16,
+              "reps": 10
+            },
+            {
+              "weight_kg": 16,
+              "reps": 10
+            }
+          ],
+          "custom": {
+            "title": "Sentadilla Goblet (Pesa Rusa)",
+            "exercise_type": "weight_reps",
+            "equipment_category": "kettlebell",
+            "muscle_group": "quadriceps",
+            "other_muscles": [
+              "glutes",
+              "abdominals"
+            ]
+          }
+        },
+        {
+          "match": [
+            "Zancada Inversa Goblet (Pesa Rusa)",
+            "Goblet Reverse Lunge",
+            "Reverse Lunge (Kettlebell)"
+          ],
+          "rest_seconds": 90,
+          "notes": "KB pegada al pecho (12–16 kg), 10 por pierna. Sustituye a la zancada con mancuernas: nada colgando que tire del trapecio",
+          "sets": [
+            {
+              "weight_kg": 12,
+              "reps": 10
+            },
+            {
+              "weight_kg": 12,
+              "reps": 10
+            },
+            {
+              "weight_kg": 12,
+              "reps": 10
+            }
+          ],
+          "custom": {
+            "title": "Zancada Inversa Goblet (Pesa Rusa)",
+            "exercise_type": "weight_reps",
+            "equipment_category": "kettlebell",
+            "muscle_group": "quadriceps",
+            "other_muscles": [
+              "glutes",
+              "hamstrings"
+            ]
+          }
+        },
+        {
+          "match": [
+            "Hip Thrust (Machine)",
+            "Hip Thrust (Máquina)",
+            "Hip Thrust (Barbell)",
+            "Hip Thrust"
+          ],
+          "rest_seconds": 90,
+          "notes": "Sustituye a rumano + remo. Pausa 1 s arriba, barbilla recogida. Si no hay máquina: barra sobre la cadera con almohadilla",
+          "sets": [
+            {
+              "weight_kg": 40,
+              "reps": 12
+            },
+            {
+              "weight_kg": 40,
+              "reps": 12
+            },
+            {
+              "weight_kg": 40,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Extensión de Pierna"
+          ],
+          "rest_seconds": 90,
+          "notes": "",
+          "sets": [
+            {
+              "weight_kg": 65,
+              "reps": 12
+            },
+            {
+              "weight_kg": 65,
+              "reps": 12
+            },
+            {
+              "weight_kg": 65,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Remo Sentado (Máquina)"
+          ],
+          "rest_seconds": 90,
+          "notes": "Omóplatos abajo antes de tirar, sin encoger",
+          "sets": [
+            {
+              "weight_kg": 45,
+              "reps": 12
+            },
+            {
+              "weight_kg": 45,
+              "reps": 12
+            },
+            {
+              "weight_kg": 45,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Aperturas (Máquina)"
+          ],
+          "rest_seconds": 90,
+          "notes": "",
+          "sets": [
+            {
+              "weight_kg": 50,
+              "reps": 12
+            },
+            {
+              "weight_kg": 50,
+              "reps": 12
+            },
+            {
+              "weight_kg": 50,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Face Pull",
+            "Face Pull (Cable)",
+            "Jalón a la Cara"
+          ],
+          "rest_seconds": 60,
+          "notes": "Máx. 15 kg, 15 lentas, codos altos, hombros abajo. Si molesta, fuera",
+          "sets": [
+            {
+              "weight_kg": 15,
+              "reps": 15
+            },
+            {
+              "weight_kg": 15,
+              "reps": 15
+            },
+            {
+              "weight_kg": 15,
+              "reps": 15
+            }
+          ],
+          "custom": {
+            "title": "Face Pull",
+            "exercise_type": "weight_reps",
+            "equipment_category": "machine",
+            "muscle_group": "shoulders",
+            "other_muscles": [
+              "upper_back",
+              "traps"
+            ]
+          }
+        },
+        {
+          "match": [
+            "Curl predicador (máquina)"
+          ],
+          "rest_seconds": 60,
+          "notes": "",
+          "sets": [
+            {
+              "weight_kg": 40,
+              "reps": 12
+            },
+            {
+              "weight_kg": 40,
+              "reps": 12
+            },
+            {
+              "weight_kg": 40,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Extensión de Espalda (Hiperextensión con peso)"
+          ],
+          "rest_seconds": 60,
+          "notes": "Disco pegado al pecho, cuello neutro (no mirar arriba). 15 kg",
+          "sets": [
+            {
+              "weight_kg": 15,
+              "reps": 12
+            },
+            {
+              "weight_kg": 15,
+              "reps": 12
+            },
+            {
+              "weight_kg": 15,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Cable Core Pallof Press",
+            "Press Pallof",
+            "Pallof Press",
+            "Pallof Press (Cable)"
+          ],
+          "rest_seconds": 60,
+          "notes": "10 por lado; aguanta 2 s con brazos estirados",
+          "sets": [
+            {
+              "weight_kg": 10,
+              "reps": 10
+            },
+            {
+              "weight_kg": 10,
+              "reps": 10
+            },
+            {
+              "weight_kg": 10,
+              "reps": 10
+            }
+          ],
+          "custom": {
+            "title": "Press Pallof",
+            "exercise_type": "weight_reps",
+            "equipment_category": "machine",
+            "muscle_group": "abdominals",
+            "other_muscles": []
+          }
+        }
+      ]
     }
-   ]
-  },
-  {
-   "title": "Día 2 v2",
-   "notes": "Mixta: 4 dinámicos + 6 máquinas + plancha. 8–12 reps (KB 8–15), sube peso tras 3×12. Tras curar la hemorroide: halo → swing.",
-   "exercises": [
-    {
-     "match": [
-      "Press de Hombros Alterno (Pesa Rusa)",
-      "Press de Hombros (Pesa Rusa)",
-      "Kettlebell Shoulder Press",
-      "Single Arm Kettlebell Press"
-     ],
-     "custom": {
-      "title": "Press de Hombros Alterno (Pesa Rusa)",
-      "exercise_type": "weight_reps",
-      "equipment_category": "kettlebell",
-      "muscle_group": "shoulders",
-      "other_muscles": [
-       "triceps",
-       "abdominals"
-      ]
-     },
-     "rest_seconds": 90,
-     "notes": "De pie, 12 kg, 10 por lado",
-     "sets": [
-      {
-       "weight_kg": 12,
-       "reps": 10
-      },
-      {
-       "weight_kg": 12,
-       "reps": 10
-      },
-      {
-       "weight_kg": 12,
-       "reps": 10
-      }
-     ]
-    },
-    {
-     "match": [
-      "Halo con pesa rusa",
-      "Halo con Pesa Rusa",
-      "Kettlebell Halo"
-     ],
-     "rest_seconds": 60,
-     "notes": "",
-     "sets": [
-      {
-       "weight_kg": 14,
-       "reps": 12
-      },
-      {
-       "weight_kg": 14,
-       "reps": 12
-      },
-      {
-       "weight_kg": 14,
-       "reps": 12
-      }
-     ]
-    },
-    {
-     "match": [
-      "Zancada Inversa (Mancuerna)",
-      "Zancada hacia Atrás (Mancuerna)",
-      "Reverse Lunge (Dumbbell)",
-      "Dumbbell Reverse Lunge"
-     ],
-     "custom": {
-      "title": "Zancada Inversa (Mancuerna)",
-      "exercise_type": "weight_reps",
-      "equipment_category": "dumbbell",
-      "muscle_group": "quadriceps",
-      "other_muscles": [
-       "glutes",
-       "hamstrings"
-      ]
-     },
-     "rest_seconds": 90,
-     "notes": "8 kg por mancuerna, 10 por pierna",
-     "sets": [
-      {
-       "weight_kg": 8,
-       "reps": 10
-      },
-      {
-       "weight_kg": 8,
-       "reps": 10
-      },
-      {
-       "weight_kg": 8,
-       "reps": 10
-      }
-     ]
-    },
-    {
-     "match": [
-      "Peso Rumano + Remo"
-     ],
-     "custom": {
-      "title": "Peso Rumano + Remo",
-      "exercise_type": "weight_reps",
-      "equipment_category": "barbell",
-      "muscle_group": "hamstrings",
-      "other_muscles": [
-       "upper_back",
-       "glutes",
-       "lower_back"
-      ]
-     },
-     "rest_seconds": 90,
-     "notes": "Barra 25 kg; sin Valsalva, espalda neutra",
-     "sets": [
-      {
-       "weight_kg": 25,
-       "reps": 10
-      },
-      {
-       "weight_kg": 25,
-       "reps": 10
-      },
-      {
-       "weight_kg": 25,
-       "reps": 10
-      }
-     ]
-    },
-    {
-     "match": [
-      "Aperturas (Máquina)"
-     ],
-     "rest_seconds": 90,
-     "notes": "",
-     "sets": [
-      {
-       "weight_kg": 50,
-       "reps": 12
-      },
-      {
-       "weight_kg": 50,
-       "reps": 12
-      },
-      {
-       "weight_kg": 50,
-       "reps": 12
-      }
-     ]
-    },
-    {
-     "match": [
-      "Extensión de Pierna"
-     ],
-     "rest_seconds": 90,
-     "notes": "",
-     "sets": [
-      {
-       "weight_kg": 65,
-       "reps": 12
-      },
-      {
-       "weight_kg": 65,
-       "reps": 12
-      },
-      {
-       "weight_kg": 65,
-       "reps": 12
-      }
-     ]
-    },
-    {
-     "match": [
-      "Remo Sentado (Máquina)"
-     ],
-     "rest_seconds": 90,
-     "notes": "",
-     "sets": [
-      {
-       "weight_kg": 45,
-       "reps": 12
-      },
-      {
-       "weight_kg": 45,
-       "reps": 12
-      },
-      {
-       "weight_kg": 45,
-       "reps": 12
-      }
-     ]
-    },
-    {
-     "match": [
-      "Curl predicador (máquina)"
-     ],
-     "rest_seconds": 60,
-     "notes": "",
-     "sets": [
-      {
-       "weight_kg": 40,
-       "reps": 12
-      },
-      {
-       "weight_kg": 40,
-       "reps": 12
-      },
-      {
-       "weight_kg": 40,
-       "reps": 12
-      }
-     ]
-    },
-    {
-     "match": [
-      "Elevación Lateral (Máquina)"
-     ],
-     "rest_seconds": 60,
-     "notes": "",
-     "sets": [
-      {
-       "weight_kg": 35,
-       "reps": 12
-      },
-      {
-       "weight_kg": 35,
-       "reps": 12
-      },
-      {
-       "weight_kg": 35,
-       "reps": 12
-      }
-     ]
-    },
-    {
-     "match": [
-      "Extensión de Espalda (Hiperextensión con peso)"
-     ],
-     "rest_seconds": 60,
-     "notes": "Fijo 15 kg",
-     "sets": [
-      {
-       "weight_kg": 15,
-       "reps": 12
-      },
-      {
-       "weight_kg": 15,
-       "reps": 12
-      },
-      {
-       "weight_kg": 15,
-       "reps": 12
-      }
-     ]
-    },
-    {
-     "match": [
-      "Plancha",
-      "Plank"
-     ],
-     "custom": {
-      "title": "Plancha",
-      "exercise_type": "duration",
-      "equipment_category": "none",
-      "muscle_group": "abdominals",
-      "other_muscles": []
-     },
-     "rest_seconds": 60,
-     "notes": "45–60 s",
-     "sets": [
-      {
-       "duration_seconds": 45
-      },
-      {
-       "duration_seconds": 45
-      },
-      {
-       "duration_seconds": 45
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Día 1 v3",
-   "notes": "Patrones: una pierna + tirar + empujar + bisagra a una pierna + máquinas pesadas + core. 8–12 reps (KB 8–15), sube peso tras 3×12. Cuello neutro, hombros abajo. Desde enero: añadir 5 min de pliometría al inicio (pogo jumps, skipping).",
-   "exercises": [
-    {
-     "match": [
-      "Sentadilla Búlgara (Mancuerna)",
-      "Bulgarian Split Squat (Dumbbell)",
-      "Dumbbell Bulgarian Split Squat",
-      "Bulgarian Split Squat"
-     ],
-     "rest_seconds": 90,
-     "notes": "8 kg por mancuerna, 10 por pierna; pie trasero en el banco",
-     "sets": [
-      {
-       "weight_kg": 8,
-       "reps": 10
-      },
-      {
-       "weight_kg": 8,
-       "reps": 10
-      },
-      {
-       "weight_kg": 8,
-       "reps": 10
-      }
-     ],
-     "custom": {
-      "title": "Sentadilla Búlgara (Mancuerna)",
-      "exercise_type": "weight_reps",
-      "equipment_category": "dumbbell",
-      "muscle_group": "quadriceps",
-      "other_muscles": [
-       "glutes",
-       "hamstrings"
-      ]
-     }
-    },
-    {
-     "match": [
-      "Remo Invertido en Anillas",
-      "Remo Invertido",
-      "Inverted Row",
-      "Ring Row"
-     ],
-     "rest_seconds": 90,
-     "notes": "Más horizontal = más difícil. Objetivo: dominada asistida",
-     "sets": [
-      {
-       "reps": 10
-      },
-      {
-       "reps": 10
-      },
-      {
-       "reps": 10
-      }
-     ],
-     "custom": {
-      "title": "Remo Invertido en Anillas",
-      "exercise_type": "bodyweight_reps",
-      "equipment_category": "suspension",
-      "muscle_group": "upper_back",
-      "other_muscles": [
-       "lats",
-       "biceps"
-      ]
-     }
-    },
-    {
-     "match": [
-      "Flexiones",
-      "Push Up"
-     ],
-     "rest_seconds": 60,
-     "notes": "Si molesta el cuello, sáltalo. Progresión: pies elevados",
-     "sets": [
-      {
-       "reps": 8
-      },
-      {
-       "reps": 8
-      },
-      {
-       "reps": 8
-      }
-     ],
-     "custom": {
-      "title": "Flexiones",
-      "exercise_type": "bodyweight_reps",
-      "equipment_category": "none",
-      "muscle_group": "chest",
-      "other_muscles": [
-       "triceps",
-       "shoulders"
-      ]
-     }
-    },
-    {
-     "match": [
-      "Peso Muerto Rumano a una Pierna (Pesa Rusa)",
-      "Single Leg Romanian Deadlift (Kettlebell)",
-      "Single Leg Romanian Deadlift (Dumbbell)",
-      "Single Leg Romanian Deadlift"
-     ],
-     "rest_seconds": 90,
-     "notes": "KB 12 kg en la mano contraria a la pierna de apoyo; espalda neutra",
-     "sets": [
-      {
-       "weight_kg": 12,
-       "reps": 10
-      },
-      {
-       "weight_kg": 12,
-       "reps": 10
-      },
-      {
-       "weight_kg": 12,
-       "reps": 10
-      }
-     ],
-     "custom": {
-      "title": "Peso Muerto Rumano a una Pierna (Pesa Rusa)",
-      "exercise_type": "weight_reps",
-      "equipment_category": "kettlebell",
-      "muscle_group": "hamstrings",
-      "other_muscles": [
-       "glutes",
-       "lower_back"
-      ]
-     }
-    },
-    {
-     "match": [
-      "Press de Piernas Sentado"
-     ],
-     "rest_seconds": 120,
-     "notes": "",
-     "sets": [
-      {
-       "weight_kg": 170,
-       "reps": 12
-      },
-      {
-       "weight_kg": 170,
-       "reps": 12
-      },
-      {
-       "weight_kg": 170,
-       "reps": 12
-      }
-     ]
-    },
-    {
-     "match": [
-      "Press de Pecho (Máquina)"
-     ],
-     "rest_seconds": 120,
-     "notes": "",
-     "sets": [
-      {
-       "weight_kg": 50,
-       "reps": 12
-      },
-      {
-       "weight_kg": 50,
-       "reps": 12
-      },
-      {
-       "weight_kg": 50,
-       "reps": 12
-      }
-     ]
-    },
-    {
-     "match": [
-      "Jalón al Pecho (Máquina)"
-     ],
-     "rest_seconds": 90,
-     "notes": "Baja los omóplatos antes de tirar",
-     "sets": [
-      {
-       "weight_kg": 70,
-       "reps": 12
-      },
-      {
-       "weight_kg": 70,
-       "reps": 12
-      },
-      {
-       "weight_kg": 70,
-       "reps": 12
-      }
-     ]
-    },
-    {
-     "match": [
-      "Curl de Piernas Acostado (Máquina)"
-     ],
-     "rest_seconds": 60,
-     "notes": "",
-     "sets": [
-      {
-       "weight_kg": 45,
-       "reps": 12
-      },
-      {
-       "weight_kg": 45,
-       "reps": 12
-      },
-      {
-       "weight_kg": 45,
-       "reps": 12
-      }
-     ]
-    },
-    {
-     "match": [
-      "Extensión de tríceps por encima de la cabeza (cable)"
-     ],
-     "rest_seconds": 60,
-     "notes": "",
-     "sets": [
-      {
-       "weight_kg": 25,
-       "reps": 12
-      },
-      {
-       "weight_kg": 25,
-       "reps": 12
-      },
-      {
-       "weight_kg": 25,
-       "reps": 12
-      }
-     ]
-    },
-    {
-     "match": [
-      "Dead Bug",
-      "Bicho Muerto"
-     ],
-     "rest_seconds": 60,
-     "notes": "10 por lado, lumbar pegada al suelo",
-     "sets": [
-      {
-       "reps": 10
-      },
-      {
-       "reps": 10
-      },
-      {
-       "reps": 10
-      }
-     ],
-     "custom": {
-      "title": "Dead Bug",
-      "exercise_type": "bodyweight_reps",
-      "equipment_category": "none",
-      "muscle_group": "abdominals",
-      "other_muscles": []
-     }
-    }
-   ]
-  },
-  {
-   "title": "Día 2 v3",
-   "notes": "Patrones: sentadilla + empuje en diagonal + zancada + bisagra + máquinas + escápulas + antirrotación. Tras curar la hemorroide: añadir swing KB. Desde enero: 5 min de pliometría al inicio.",
-   "exercises": [
-    {
-     "match": [
-      "Sentadilla Goblet (Pesa Rusa)",
-      "Goblet Squat (Kettlebell)",
-      "Goblet Squat"
-     ],
-     "rest_seconds": 90,
-     "notes": "KB pegada al pecho, codos abajo, sin encoger hombros",
-     "sets": [
-      {
-       "weight_kg": 16,
-       "reps": 10
-      },
-      {
-       "weight_kg": 16,
-       "reps": 10
-      },
-      {
-       "weight_kg": 16,
-       "reps": 10
-      }
-     ],
-     "custom": {
-      "title": "Sentadilla Goblet (Pesa Rusa)",
-      "exercise_type": "weight_reps",
-      "equipment_category": "kettlebell",
-      "muscle_group": "quadriceps",
-      "other_muscles": [
-       "glutes",
-       "abdominals"
-      ]
-     }
-    },
-    {
-     "match": [
-      "Single Arm Landmine Press (Barbell)",
-      "Press Landmine a una Mano",
-      "Single Arm Landmine Press",
-      "Landmine Press"
-     ],
-     "rest_seconds": 90,
-     "notes": "Ligero, 10 por lado. Sin landmine: press inclinado mancuernas agarre neutro",
-     "sets": [
-      {
-       "weight_kg": 10,
-       "reps": 10
-      },
-      {
-       "weight_kg": 10,
-       "reps": 10
-      },
-      {
-       "weight_kg": 10,
-       "reps": 10
-      }
-     ],
-     "custom": {
-      "title": "Press Landmine a una Mano",
-      "exercise_type": "weight_reps",
-      "equipment_category": "barbell",
-      "muscle_group": "shoulders",
-      "other_muscles": [
-       "chest",
-       "triceps"
-      ]
-     }
-    },
-    {
-     "match": [
-      "Zancada Inversa (Mancuerna)",
-      "Reverse Lunge (Dumbbell)"
-     ],
-     "rest_seconds": 90,
-     "notes": "8 kg por mancuerna, 10 por pierna",
-     "sets": [
-      {
-       "weight_kg": 8,
-       "reps": 10
-      },
-      {
-       "weight_kg": 8,
-       "reps": 10
-      },
-      {
-       "weight_kg": 8,
-       "reps": 10
-      }
-     ]
-    },
-    {
-     "match": [
-      "Peso Rumano + Remo"
-     ],
-     "rest_seconds": 90,
-     "notes": "Mirando al suelo, sin encoger",
-     "sets": [
-      {
-       "weight_kg": 20,
-       "reps": 10
-      },
-      {
-       "weight_kg": 20,
-       "reps": 10
-      },
-      {
-       "weight_kg": 20,
-       "reps": 10
-      }
-     ]
-    },
-    {
-     "match": [
-      "Extensión de Pierna"
-     ],
-     "rest_seconds": 90,
-     "notes": "",
-     "sets": [
-      {
-       "weight_kg": 65,
-       "reps": 12
-      },
-      {
-       "weight_kg": 65,
-       "reps": 12
-      },
-      {
-       "weight_kg": 65,
-       "reps": 12
-      }
-     ]
-    },
-    {
-     "match": [
-      "Remo Sentado (Máquina)"
-     ],
-     "rest_seconds": 90,
-     "notes": "Omóplatos abajo y atrás",
-     "sets": [
-      {
-       "weight_kg": 45,
-       "reps": 12
-      },
-      {
-       "weight_kg": 45,
-       "reps": 12
-      },
-      {
-       "weight_kg": 45,
-       "reps": 12
-      }
-     ]
-    },
-    {
-     "match": [
-      "Aperturas (Máquina)"
-     ],
-     "rest_seconds": 90,
-     "notes": "",
-     "sets": [
-      {
-       "weight_kg": 50,
-       "reps": 12
-      },
-      {
-       "weight_kg": 50,
-       "reps": 12
-      },
-      {
-       "weight_kg": 50,
-       "reps": 12
-      }
-     ]
-    },
-    {
-     "match": [
-      "Face Pull",
-      "Face Pull (Cable)",
-      "Jalón a la Cara"
-     ],
-     "rest_seconds": 60,
-     "notes": "Ligero, codos altos, sin encoger",
-     "sets": [
-      {
-       "weight_kg": 15,
-       "reps": 15
-      },
-      {
-       "weight_kg": 15,
-       "reps": 15
-      },
-      {
-       "weight_kg": 15,
-       "reps": 15
-      }
-     ],
-     "custom": {
-      "title": "Face Pull",
-      "exercise_type": "weight_reps",
-      "equipment_category": "machine",
-      "muscle_group": "shoulders",
-      "other_muscles": [
-       "upper_back",
-       "traps"
-      ]
-     }
-    },
-    {
-     "match": [
-      "Curl predicador (máquina)"
-     ],
-     "rest_seconds": 60,
-     "notes": "",
-     "sets": [
-      {
-       "weight_kg": 40,
-       "reps": 12
-      },
-      {
-       "weight_kg": 40,
-       "reps": 12
-      },
-      {
-       "weight_kg": 40,
-       "reps": 12
-      }
-     ]
-    },
-    {
-     "match": [
-      "Extensión de Espalda (Hiperextensión con peso)"
-     ],
-     "rest_seconds": 60,
-     "notes": "Fijo 15 kg",
-     "sets": [
-      {
-       "weight_kg": 15,
-       "reps": 12
-      },
-      {
-       "weight_kg": 15,
-       "reps": 12
-      },
-      {
-       "weight_kg": 15,
-       "reps": 12
-      }
-     ]
-    },
-    {
-     "match": [
-      "Cable Core Pallof Press",
-      "Press Pallof",
-      "Pallof Press",
-      "Pallof Press (Cable)"
-     ],
-     "rest_seconds": 60,
-     "notes": "10 por lado; aguanta 2 s con brazos estirados",
-     "sets": [
-      {
-       "weight_kg": 10,
-       "reps": 10
-      },
-      {
-       "weight_kg": 10,
-       "reps": 10
-      },
-      {
-       "weight_kg": 10,
-       "reps": 10
-      }
-     ],
-     "custom": {
-      "title": "Press Pallof",
-      "exercise_type": "weight_reps",
-      "equipment_category": "machine",
-      "muscle_group": "abdominals",
-      "other_muscles": []
-     }
-    }
-   ]
-  }
- ]
+  ]
 }
