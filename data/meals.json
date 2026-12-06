@@ -467,5 +467,16 @@
 ["2026-12-05", "Cena", "Ensalada habitual con aliño habitual", "1 grande", 260, 14, 10, 27, 2.6],
 ["2026-12-05", "Cena", "Tortilla francesa (2 huevos + 3 claras, 3 g aceite)", "1", 232, 23.5, 13.5, 1, 0.6],
 ["2026-12-05", "Postre", "Yogur griego 2 %", "250 g", 175, 17.5, 5, 10, 0.2],
-["2026-12-05", "Postre", "Plátano", "1", 105, 1.3, 0.3, 27, 0]
+["2026-12-05", "Postre", "Plátano", "1", 105, 1.3, 0.3, 27, 0],
+["2026-12-06", "Pre-carrera", "Plátano", "1", 105, 1.3, 0.3, 27, 0],
+["2026-12-06", "Comida", "Lechuga", "1 entera (~400 g)", 60, 5, 0.8, 8, 0.1],
+["2026-12-06", "Comida", "Tomates pequeños", "200 g", 36, 1.8, 0.4, 6.4, 0],
+["2026-12-06", "Comida", "Garbanzos cocidos", "70 g", 98, 5, 1.8, 14, 0.4],
+["2026-12-06", "Comida", "Aceitunas", "10 (~40 g)", 58, 0.4, 6, 0.4, 1.0],
+["2026-12-06", "Comida", "Aliño habitual (30 ml vinagre, 15 g soja, 8 g aceite, 15 g mostaza)", "1", 109, 1.5, 9.5, 2, 2.3],
+["2026-12-06", "Comida", "Pan (½ blanco, ½ centeno)", "100 g", 242, 7.5, 2.1, 46, 1.3],
+["2026-12-06", "Comida", "Wirsing cocido", "300 g", 75, 9, 1.2, 7.5, 0.1],
+["2026-12-06", "Comida", "Ajada (7,5 ml aceite, 2 ajos, pimentón, sal)", "1", 78, 0.5, 7.4, 2.3, 1.0],
+["2026-12-06", "Comida", "Huevos poché", "2", 143, 12.6, 9.5, 0.7, 0.4],
+["2026-12-06", "Comida", "Calamares en su tinta (lata)", "80 g escurridos", 114, 12, 6.4, 2.4, 1.2]
 ]
