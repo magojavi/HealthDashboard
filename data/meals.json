@@ -478,5 +478,12 @@
 ["2026-12-06", "Comida", "Wirsing cocido", "300 g", 75, 9, 1.2, 7.5, 0.1],
 ["2026-12-06", "Comida", "Ajada (7,5 ml aceite, 2 ajos, pimentón, sal)", "1", 78, 0.5, 7.4, 2.3, 1.0],
 ["2026-12-06", "Comida", "Huevos poché", "2", 143, 12.6, 9.5, 0.7, 0.4],
-["2026-12-06", "Comida", "Calamares en su tinta (lata)", "80 g escurridos", 114, 12, 6.4, 2.4, 1.2]
+["2026-12-06", "Comida", "Calamares en su tinta (lata)", "80 g escurridos", 114, 12, 6.4, 2.4, 1.2],
+["2026-12-06", "Cena", "Nigiri de salmón", "2", 120, 6, 2.5, 18, 0.8],
+["2026-12-06", "Cena", "Uramaki de salmón (sin freír)", "4", 190, 7, 6, 27, 1.0],
+["2026-12-06", "Cena", "Maki de salmón", "4", 110, 4.5, 1.2, 21, 0.5],
+["2026-12-06", "Cena", "Maki de aguacate", "4", 100, 1.8, 2.5, 18, 0.4],
+["2026-12-06", "Cena", "Sopa de miso con salmón (pequeña)", "1", 70, 6, 3, 5, 1.8],
+["2026-12-06", "Cena", "Ensalada de wakame", "½ (~50 g)", 40, 0.7, 1.8, 5, 1.0],
+["2026-12-06", "Cena", "Salsa de soja (supuesta)", "~10 ml", 6, 0.8, 0, 0.5, 1.6]
 ]
