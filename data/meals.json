@@ -493,5 +493,16 @@
 ["2026-12-07", "Cena", "Aliño habitual ×50 %", "½", 53, 1.5, 4.5, 1.5, 1.25],
 ["2026-12-07", "Cena", "Cerveza sin alcohol", "0,5 L", 125, 1, 0, 27, 0],
 ["2026-12-07", "Postre", "Magerquark", "250 g", 168, 30, 0.5, 10, 0.2],
-["2026-12-07", "Postre", "Chocolate con leche Lidl (Fin Carré)", "2 cuadraditos (~8 g)", 51, 0.7, 3.8, 3.5, 0.01]
+["2026-12-07", "Postre", "Chocolate con leche Lidl (Fin Carré)", "2 cuadraditos (~8 g)", 51, 0.7, 3.8, 3.5, 0.01],
+["2026-12-10", "Comida", "Ensalada EDK (con aliño EDK)", "1", 620, 54, 28.5, 32, 3.7],
+["2026-12-10", "Merienda", "Mandarinas", "3", 112, 1.7, 0.6, 25, 0],
+["2026-12-10", "Merienda", "Pretzels snack", "20 g", 76, 2, 0.6, 15.5, 0.8],
+["2026-12-10", "Cena", "Fiambre de pollo casero (5 g sal/kg)", "375 g", 544, 112.5, 9.4, 3.8, 2.5],
+["2026-12-10", "Cena", "Lechuga iceberg", "1 entera (~500 g)", 70, 4.5, 0.5, 9, 0.1],
+["2026-12-10", "Cena", "Tomate", "1", 24, 1.2, 0.3, 3.5, 0],
+["2026-12-10", "Cena", "Aceitunas", "10 (~40 g)", 52, 0.4, 5, 0.4, 1.4],
+["2026-12-10", "Cena", "Mozzarella light (Milbona)", "125 g", 196, 24, 10.6, 1.3, 0.6],
+["2026-12-10", "Cena", "Aliño habitual", "1", 105, 3, 9, 3, 2.5],
+["2026-12-10", "Postre", "Magerquark", "250 g", 168, 30, 0.5, 10, 0.2],
+["2026-12-10", "Postre", "Plátano", "1", 105, 1.3, 0.3, 27, 0]
 ]
