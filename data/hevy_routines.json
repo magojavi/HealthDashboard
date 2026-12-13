@@ -1407,6 +1407,288 @@
           }
         }
       ]
+    },
+    {
+      "title": "Entreno 13.12.26",
+      "notes": "Día 2 con variaciones para corredor (plano lateral, sóleo, glúteo medio, aductores). Después: 8,4 km en cinta, 1 % inclinación: 1,5 km a 9,2 km/h y resto a 10 km/h, pulso <150.",
+      "exercises": [
+        {
+          "match": [
+            "Sentadilla Goblet (Pesa Rusa)",
+            "Goblet Squat (Kettlebell)",
+            "Goblet Squat"
+          ],
+          "rest_seconds": 90,
+          "notes": "KB pegada al pecho, codos abajo, sin encoger hombros",
+          "sets": [
+            {
+              "weight_kg": 26,
+              "reps": 12
+            },
+            {
+              "weight_kg": 26,
+              "reps": 12
+            },
+            {
+              "weight_kg": 26,
+              "reps": 12
+            }
+          ],
+          "custom": {
+            "title": "Sentadilla Goblet (Pesa Rusa)",
+            "exercise_type": "weight_reps",
+            "equipment_category": "kettlebell",
+            "muscle_group": "quadriceps",
+            "other_muscles": [
+              "glutes",
+              "abdominals"
+            ]
+          }
+        },
+        {
+          "match": [
+            "Zancada Lateral Goblet (Pesa Rusa)",
+            "Lateral Lunge (Kettlebell)",
+            "Zancada Lateral",
+            "Lateral Lunge",
+            "Cossack Squat"
+          ],
+          "rest_seconds": 90,
+          "notes": "KB al pecho, 8 por lado. Cadera atrás, pierna contraria estirada",
+          "sets": [
+            {
+              "weight_kg": 14,
+              "reps": 8
+            },
+            {
+              "weight_kg": 14,
+              "reps": 8
+            },
+            {
+              "weight_kg": 14,
+              "reps": 8
+            }
+          ],
+          "custom": {
+            "title": "Zancada Lateral Goblet (Pesa Rusa)",
+            "exercise_type": "weight_reps",
+            "equipment_category": "kettlebell",
+            "muscle_group": "quadriceps",
+            "other_muscles": [
+              "adductors",
+              "glutes"
+            ]
+          }
+        },
+        {
+          "match": [
+            "Peso Rumano + Remo"
+          ],
+          "rest_seconds": 90,
+          "notes": "Mirando al suelo, sin encoger",
+          "sets": [
+            {
+              "weight_kg": 30,
+              "reps": 12
+            },
+            {
+              "weight_kg": 30,
+              "reps": 12
+            },
+            {
+              "weight_kg": 30,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Gemelo a una Pierna Rodilla Flexionada (Mancuerna)",
+            "Single Leg Bent Knee Calf Raise",
+            "Seated Calf Raise (Dumbbell)"
+          ],
+          "rest_seconds": 60,
+          "notes": "Sóleo: rodilla algo flexionada, en escalón, 3 s bajando. 15 por pierna. Parar si el arco del pie >2/10",
+          "sets": [
+            {
+              "weight_kg": 12,
+              "reps": 15
+            },
+            {
+              "weight_kg": 12,
+              "reps": 15
+            },
+            {
+              "weight_kg": 12,
+              "reps": 15
+            }
+          ],
+          "custom": {
+            "title": "Gemelo a una Pierna Rodilla Flexionada (Mancuerna)",
+            "exercise_type": "weight_reps",
+            "equipment_category": "dumbbell",
+            "muscle_group": "calves",
+            "other_muscles": []
+          }
+        },
+        {
+          "match": [
+            "Remo Sentado (Máquina)"
+          ],
+          "rest_seconds": 90,
+          "notes": "Omóplatos abajo antes de tirar",
+          "sets": [
+            {
+              "weight_kg": 50,
+              "reps": 12
+            },
+            {
+              "weight_kg": 50,
+              "reps": 12
+            },
+            {
+              "weight_kg": 50,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Hip Abduction (Machine)",
+            "Abducción de Cadera (Máquina)",
+            "Abductora (Máquina)"
+          ],
+          "rest_seconds": 60,
+          "notes": "Glúteo medio. Controlado, 1 s abierto",
+          "sets": [
+            {
+              "weight_kg": 40,
+              "reps": 15
+            },
+            {
+              "weight_kg": 40,
+              "reps": 15
+            },
+            {
+              "weight_kg": 40,
+              "reps": 15
+            }
+          ]
+        },
+        {
+          "match": [
+            "Face Pull",
+            "Face Pull (Cable)",
+            "Jalón a la Cara"
+          ],
+          "rest_seconds": 60,
+          "notes": "25–30 kg, codos altos, sin encoger",
+          "sets": [
+            {
+              "weight_kg": 27.5,
+              "reps": 15
+            },
+            {
+              "weight_kg": 27.5,
+              "reps": 15
+            },
+            {
+              "weight_kg": 27.5,
+              "reps": 15
+            }
+          ],
+          "custom": {
+            "title": "Face Pull",
+            "exercise_type": "weight_reps",
+            "equipment_category": "machine",
+            "muscle_group": "shoulders",
+            "other_muscles": [
+              "upper_back",
+              "traps"
+            ]
+          }
+        },
+        {
+          "match": [
+            "Copenhagen Plank",
+            "Plancha Copenhague"
+          ],
+          "rest_seconds": 45,
+          "notes": "Versión fácil: rodilla apoyada en el banco. 20–30 s por lado",
+          "sets": [
+            {
+              "duration_seconds": 25
+            },
+            {
+              "duration_seconds": 25
+            },
+            {
+              "duration_seconds": 25
+            }
+          ],
+          "custom": {
+            "title": "Plancha Copenhague",
+            "exercise_type": "duration",
+            "equipment_category": "none",
+            "muscle_group": "adductors",
+            "other_muscles": [
+              "abdominals"
+            ]
+          }
+        },
+        {
+          "match": [
+            "Curl predicador (máquina)"
+          ],
+          "rest_seconds": 60,
+          "notes": "",
+          "sets": [
+            {
+              "weight_kg": 45,
+              "reps": 12
+            },
+            {
+              "weight_kg": 45,
+              "reps": 12
+            },
+            {
+              "weight_kg": 45,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Cable Core Pallof Press",
+            "Press Pallof",
+            "Pallof Press",
+            "Pallof Press (Cable)"
+          ],
+          "rest_seconds": 60,
+          "notes": "12 por lado, aguanta 2 s",
+          "sets": [
+            {
+              "weight_kg": 60,
+              "reps": 12
+            },
+            {
+              "weight_kg": 60,
+              "reps": 12
+            },
+            {
+              "weight_kg": 60,
+              "reps": 12
+            }
+          ],
+          "custom": {
+            "title": "Press Pallof",
+            "exercise_type": "weight_reps",
+            "equipment_category": "machine",
+            "muscle_group": "abdominals",
+            "other_muscles": []
+          }
+        }
+      ]
     }
   ]
 }
