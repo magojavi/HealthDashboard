@@ -1447,35 +1447,21 @@
         },
         {
           "match": [
-            "Zancada Lateral Goblet (Pesa Rusa)",
-            "Lateral Lunge (Kettlebell)"
+            "Lateral Lunge"
           ],
           "rest_seconds": 90,
-          "notes": "KB al pecho, 8 por lado. Cadera atrás, pierna contraria estirada",
+          "notes": "Con KB 12–16 al pecho (anótalo en nota: la plantilla es sin peso). 8 por lado",
           "sets": [
             {
-              "weight_kg": 14,
               "reps": 8
             },
             {
-              "weight_kg": 14,
               "reps": 8
             },
             {
-              "weight_kg": 14,
               "reps": 8
             }
-          ],
-          "custom": {
-            "title": "Zancada Lateral Goblet (Pesa Rusa)",
-            "exercise_type": "weight_reps",
-            "equipment_category": "kettlebell",
-            "muscle_group": "quadriceps",
-            "other_muscles": [
-              "adductors",
-              "glutes"
-            ]
-          }
+          ]
         },
         {
           "match": [
@@ -1500,33 +1486,26 @@
         },
         {
           "match": [
-            "Gemelo a una Pierna Rodilla Flexionada (Mancuerna)",
-            "Single Leg Bent Knee Calf Raise",
-            "Seated Calf Raise (Dumbbell)"
+            "Seated Calf Raise",
+            "Seated Calf Raise (Machine)",
+            "Seated Calf Raise (Plate Loaded)"
           ],
           "rest_seconds": 60,
-          "notes": "Sóleo: rodilla algo flexionada, en escalón, 3 s bajando. 15 por pierna. Parar si el arco del pie >2/10",
+          "notes": "Sóleo (rodilla flexionada). 3 s bajando. Parar si el arco del pie >2/10",
           "sets": [
             {
-              "weight_kg": 12,
+              "weight_kg": 30,
               "reps": 15
             },
             {
-              "weight_kg": 12,
+              "weight_kg": 30,
               "reps": 15
             },
             {
-              "weight_kg": 12,
+              "weight_kg": 30,
               "reps": 15
             }
-          ],
-          "custom": {
-            "title": "Gemelo a una Pierna Rodilla Flexionada (Mancuerna)",
-            "exercise_type": "weight_reps",
-            "equipment_category": "dumbbell",
-            "muscle_group": "calves",
-            "other_muscles": []
-          }
+          ]
         },
         {
           "match": [
@@ -1607,31 +1586,24 @@
         },
         {
           "match": [
-            "Copenhagen Plank",
-            "Plancha Copenhague"
+            "Hip Adduction (Machine)"
           ],
-          "rest_seconds": 45,
-          "notes": "Versión fácil: rodilla apoyada en el banco. 20–30 s por lado",
+          "rest_seconds": 60,
+          "notes": "Aductores (en vez de plancha Copenhague). Controlado",
           "sets": [
             {
-              "duration_seconds": 25
+              "weight_kg": 40,
+              "reps": 15
             },
             {
-              "duration_seconds": 25
+              "weight_kg": 40,
+              "reps": 15
             },
             {
-              "duration_seconds": 25
+              "weight_kg": 40,
+              "reps": 15
             }
-          ],
-          "custom": {
-            "title": "Plancha Copenhague",
-            "exercise_type": "duration",
-            "equipment_category": "none",
-            "muscle_group": "adductors",
-            "other_muscles": [
-              "abdominals"
-            ]
-          }
+          ]
         },
         {
           "match": [
@@ -1685,7 +1657,8 @@
             "other_muscles": []
           }
         }
-      ]
+      ],
+      "update": true
     }
   ]
 }
