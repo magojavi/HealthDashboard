@@ -1658,6 +1658,195 @@
           }
         }
       ]
+    },
+    {
+      "title": "Madrid v1",
+      "notes": "Full body en superseries (1A+1B, 2A+2B...). 3 vueltas, 60–75 s de descanso tras cada pareja. Después: Parque Santander ~8 km Z2 <150 ppm.",
+      "exercises": [
+        {
+          "match": [
+            "Sentadilla Goblet (Pesa Rusa)",
+            "Goblet Squat"
+          ],
+          "rest_seconds": 0,
+          "notes": "Superserie 1A",
+          "sets": [
+            {
+              "weight_kg": 28,
+              "reps": 12
+            },
+            {
+              "weight_kg": 28,
+              "reps": 12
+            },
+            {
+              "weight_kg": 28,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Jalón al Pecho (Cable)",
+            "Lat Pulldown (Cable)",
+            "Jalón al Pecho (Máquina)",
+            "Lat Pulldown (Machine)"
+          ],
+          "rest_seconds": 75,
+          "notes": "Superserie 1B",
+          "sets": [
+            {
+              "weight_kg": 55,
+              "reps": 12
+            },
+            {
+              "weight_kg": 55,
+              "reps": 12
+            },
+            {
+              "weight_kg": 55,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Hip Thrust (Machine)",
+            "Hip Thrust (Barbell)",
+            "Hip Thrust"
+          ],
+          "rest_seconds": 0,
+          "notes": "Superserie 2A (en lugar de peso muerto). Pausa 1 s arriba",
+          "sets": [
+            {
+              "weight_kg": 40,
+              "reps": 12
+            },
+            {
+              "weight_kg": 40,
+              "reps": 12
+            },
+            {
+              "weight_kg": 40,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Press de Pecho (Máquina)",
+            "Chest Press (Machine)",
+            "Bench Press (Dumbbell)"
+          ],
+          "rest_seconds": 75,
+          "notes": "Superserie 2B",
+          "sets": [
+            {
+              "weight_kg": 55,
+              "reps": 12
+            },
+            {
+              "weight_kg": 55,
+              "reps": 12
+            },
+            {
+              "weight_kg": 55,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Reverse Lunge (Dumbbell)",
+            "Zancada Inversa (Mancuernas)",
+            "Step Up"
+          ],
+          "rest_seconds": 0,
+          "notes": "Superserie 3A. 10 por pierna",
+          "sets": [
+            {
+              "weight_kg": 12,
+              "reps": 10
+            },
+            {
+              "weight_kg": 12,
+              "reps": 10
+            },
+            {
+              "weight_kg": 12,
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "match": [
+            "Remo Sentado (Máquina)",
+            "Seated Row (Machine)",
+            "Seated Cable Row - V Grip (Cable)"
+          ],
+          "rest_seconds": 75,
+          "notes": "Superserie 3B. Omóplatos abajo",
+          "sets": [
+            {
+              "weight_kg": 50,
+              "reps": 12
+            },
+            {
+              "weight_kg": 50,
+              "reps": 12
+            },
+            {
+              "weight_kg": 50,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Seated Calf Raise",
+            "Standing Calf Raise (Machine)",
+            "Calf Raise (Dumbbell)"
+          ],
+          "rest_seconds": 0,
+          "notes": "Superserie 4A. Sóleo, 3 s bajando",
+          "sets": [
+            {
+              "weight_kg": 30,
+              "reps": 15
+            },
+            {
+              "weight_kg": 30,
+              "reps": 15
+            },
+            {
+              "weight_kg": 30,
+              "reps": 15
+            }
+          ]
+        },
+        {
+          "match": [
+            "Cable Core Pallof Press",
+            "Press Pallof con cable"
+          ],
+          "rest_seconds": 75,
+          "notes": "Superserie 4B. 12 por lado",
+          "sets": [
+            {
+              "weight_kg": 60,
+              "reps": 12
+            },
+            {
+              "weight_kg": 60,
+              "reps": 12
+            },
+            {
+              "weight_kg": 60,
+              "reps": 12
+            }
+          ]
+        }
+      ]
     }
   ]
 }
