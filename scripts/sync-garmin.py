@@ -45,6 +45,7 @@ from garminconnect import Garmin
 
 ACTIVITIES_PATH = os.environ.get("ACTIVITIES_JSON_PATH", "data/activities.json")
 SLEEP_PATH = os.environ.get("SLEEP_JSON_PATH", "data/sleep.json")
+TIMES_PATH = os.environ.get("ACTIVITY_TIMES_JSON_PATH", "data/activity_times.json")  # {activity_id: startTimeLocal}
 
 ACTIVITY_LOOKBACK_COUNT = 60   # most recent N activities to re-check each run
 SLEEP_LOOKBACK_DAYS = 10       # re-check sleep for the last N days each run
@@ -104,7 +105,7 @@ def activity_fingerprint(row):
     return (date_, type_, dist_r, dur_r)
 
 
-def fetch_recent_activities(client):
+def fetch_recent_activities(client, times=None):
     raw = client.get_activities(0, ACTIVITY_LOOKBACK_COUNT)
     rows = []
     for a in raw:
@@ -170,6 +171,8 @@ def fetch_recent_activities(client):
 
         activity_id = a.get("activityId")
         activity_name = a.get("activityName") or None
+        if times is not None and activity_id:
+            times[str(activity_id)] = start_local
 
         rows.append([
             activity_date, mapped_type, distance_km, duration_min, avg_hr,
@@ -261,7 +264,8 @@ def main():
     print("Logged in.")
 
     print(f"Fetching last {ACTIVITY_LOOKBACK_COUNT} activities...")
-    new_activities = fetch_recent_activities(client)
+    times = load_json(TIMES_PATH, {})
+    new_activities = fetch_recent_activities(client, times)
     print(f"  fetched {len(new_activities)} activities")
 
     print(f"Fetching sleep data for the last {SLEEP_LOOKBACK_DAYS} days...")
@@ -279,6 +283,7 @@ def main():
 
     save_json(ACTIVITIES_PATH, merged_activities)
     save_json(SLEEP_PATH, merged_sleep)
+    save_json(TIMES_PATH, dict(sorted(times.items())))
     print("Done.")
 
 
