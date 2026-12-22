@@ -1661,15 +1661,15 @@
     },
     {
       "title": "Madrid v1",
-      "notes": "Full body en superseries (1A+1B, 2A+2B...). 3 vueltas, 60–75 s de descanso tras cada pareja. Después: Parque Santander ~8 km Z2 <150 ppm.",
+      "notes": "Full body, series normales: 3 series por ejercicio, 75–90 s de descanso. ~60–65'.",
       "exercises": [
         {
           "match": [
             "Sentadilla Goblet (Pesa Rusa)",
             "Goblet Squat"
           ],
-          "rest_seconds": 0,
-          "notes": "Superserie 1A",
+          "rest_seconds": 90,
+          "notes": "",
           "sets": [
             {
               "weight_kg": 28,
@@ -1693,7 +1693,7 @@
             "Lat Pulldown (Machine)"
           ],
           "rest_seconds": 75,
-          "notes": "Superserie 1B",
+          "notes": "",
           "sets": [
             {
               "weight_kg": 55,
@@ -1715,8 +1715,8 @@
             "Hip Thrust (Barbell)",
             "Hip Thrust"
           ],
-          "rest_seconds": 0,
-          "notes": "Superserie 2A (en lugar de peso muerto). Pausa 1 s arriba",
+          "rest_seconds": 90,
+          "notes": "Pausa 1 s arriba (en lugar de peso muerto)",
           "sets": [
             {
               "weight_kg": 40,
@@ -1739,7 +1739,7 @@
             "Bench Press (Dumbbell)"
           ],
           "rest_seconds": 75,
-          "notes": "Superserie 2B",
+          "notes": "",
           "sets": [
             {
               "weight_kg": 55,
@@ -1761,8 +1761,8 @@
             "Zancada Inversa (Mancuernas)",
             "Step Up"
           ],
-          "rest_seconds": 0,
-          "notes": "Superserie 3A. 10 por pierna",
+          "rest_seconds": 75,
+          "notes": "10 por pierna",
           "sets": [
             {
               "weight_kg": 12,
@@ -1785,7 +1785,7 @@
             "Seated Cable Row - V Grip (Cable)"
           ],
           "rest_seconds": 75,
-          "notes": "Superserie 3B. Omóplatos abajo",
+          "notes": "Omóplatos abajo",
           "sets": [
             {
               "weight_kg": 50,
@@ -1807,8 +1807,8 @@
             "Standing Calf Raise (Machine)",
             "Calf Raise (Dumbbell)"
           ],
-          "rest_seconds": 0,
-          "notes": "Superserie 4A. Sóleo, 3 s bajando",
+          "rest_seconds": 75,
+          "notes": "Sóleo, 3 s bajando",
           "sets": [
             {
               "weight_kg": 30,
@@ -1830,7 +1830,7 @@
             "Press Pallof con cable"
           ],
           "rest_seconds": 75,
-          "notes": "Superserie 4B. 12 por lado",
+          "notes": "12 por lado",
           "sets": [
             {
               "weight_kg": 60,
@@ -1846,7 +1846,8 @@
             }
           ]
         }
-      ]
+      ],
+      "update": true
     }
   ]
 }
