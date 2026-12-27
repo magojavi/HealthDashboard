@@ -1967,16 +1967,19 @@
             "Caminata Lateral con Banda Elástica"
           ],
           "rest_seconds": 45,
-          "notes": "Isometría contra la pared: de pie, lado de la pierna a trabajar junto a la pared, empujar la rodilla contra ella sin moverse, 30 s por lado. Indicado para trocanteritis",
+          "notes": "ISOMETRÍA contra la pared (plantilla de Hevy más cercana): de pie, lado de la pierna junto a la pared, empujar la rodilla hacia la pared sin moverse. 5 empujes de 10 s por lado (reps = empujes). Suave, sin dolor. Indicado para trocanteritis",
           "sets": [
             {
-              "duration_seconds": 30
+              "weight_kg": 0,
+              "reps": 5
             },
             {
-              "duration_seconds": 30
+              "weight_kg": 0,
+              "reps": 5
             },
             {
-              "duration_seconds": 30
+              "weight_kg": 0,
+              "reps": 5
             }
           ]
         },
