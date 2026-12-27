@@ -1957,11 +1957,14 @@
         },
         {
           "match": [
-            "Abducción de Cadera Isométrica",
             "Isometric Hip Abduction",
-            "Abducción de Cadera (Peso Corporal)",
             "Hip Abduction (Bodyweight)",
-            "Standing Hip Abduction"
+            "Standing Hip Abduction",
+            "Hip Abduction (Cable)",
+            "Hip Abduction (Band)",
+            "Lateral Band Walks",
+            "Clamshell",
+            "Caminata Lateral con Banda Elástica"
           ],
           "rest_seconds": 45,
           "notes": "Isometría contra la pared: de pie, lado de la pierna a trabajar junto a la pared, empujar la rodilla contra ella sin moverse, 30 s por lado. Indicado para trocanteritis",
