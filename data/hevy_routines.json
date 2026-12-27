@@ -1850,7 +1850,7 @@
     },
     {
       "title": "Roche · Mamá y tía",
-      "notes": "30'. Muy suave: esfuerzo 5–6/10, deben sobrar 3–4 reps. 45 s de descanso. Respirar soltando aire al hacer fuerza. Parar si algo duele.",
+      "notes": "30'. 8 ejercicios × 3 series cada uno, 45 s de descanso. Muy suave: deben sobrar 3–4 reps. Mamá (trocanteritis): no juntar ni cruzar rodillas, silla alta, rango sin dolor (molestia ≤2/10 vale).",
       "exercises": [
         {
           "match": [
@@ -1860,7 +1860,7 @@
             "Sentadilla (Banda)"
           ],
           "rest_seconds": 45,
-          "notes": "Levantarse y sentarse de una silla, sin manos si se puede",
+          "notes": "Silla alta. Rodillas separadas al ancho de cadera, sin juntarlas. Mamá: rango sin dolor",
           "sets": [
             {
               "reps": 10
@@ -1920,7 +1920,7 @@
             "Puente de Glúteos con Una Pierna"
           ],
           "rest_seconds": 45,
-          "notes": "Con las dos piernas, en esterilla",
+          "notes": "Rodillas separadas al ancho de cadera, sin goma en las rodillas. Subir solo hasta donde no moleste",
           "sets": [
             {
               "reps": 12
@@ -1957,21 +1957,23 @@
         },
         {
           "match": [
-            "Curl de Bíceps (Banda)",
-            "Curl Martillo (Banda)",
-            "Curl de Bíceps (Mancuerna)"
+            "Abducción de Cadera Isométrica",
+            "Isometric Hip Abduction",
+            "Abducción de Cadera (Peso Corporal)",
+            "Hip Abduction (Bodyweight)",
+            "Standing Hip Abduction"
           ],
           "rest_seconds": 45,
-          "notes": "Con goma suave",
+          "notes": "Isometría contra la pared: de pie, lado de la pierna a trabajar junto a la pared, empujar la rodilla contra ella sin moverse, 30 s por lado. Indicado para trocanteritis",
           "sets": [
             {
-              "reps": 12
+              "duration_seconds": 30
             },
             {
-              "reps": 12
+              "duration_seconds": 30
             },
             {
-              "reps": 12
+              "duration_seconds": 30
             }
           ]
         },
@@ -2001,7 +2003,7 @@
             "Press Pallof con cable"
           ],
           "rest_seconds": 45,
-          "notes": "De pie, goma anclada a una puerta, 10 por lado",
+          "notes": "De pie, pies al ancho de cadera (no cruzar), goma anclada a una puerta, 10 por lado",
           "sets": [
             {
               "reps": 10
@@ -2014,7 +2016,8 @@
             }
           ]
         }
-      ]
+      ],
+      "update": true
     },
     {
       "title": "Roche · Javi y Alex",
@@ -2080,6 +2083,24 @@
             {
               "weight_kg": 20,
               "reps": 15
+            }
+          ]
+        },
+        {
+          "match": [
+            "Sentadilla con Salto"
+          ],
+          "rest_seconds": 75,
+          "notes": "Explosivo y aterrizaje suave, rodillas alineadas. Alex igual, sin peso",
+          "sets": [
+            {
+              "reps": 12
+            },
+            {
+              "reps": 12
+            },
+            {
+              "reps": 12
             }
           ]
         },
@@ -2189,24 +2210,6 @@
         },
         {
           "match": [
-            "Press Balloof Con Banda"
-          ],
-          "rest_seconds": 60,
-          "notes": "10 por lado",
-          "sets": [
-            {
-              "reps": 10
-            },
-            {
-              "reps": 10
-            },
-            {
-              "reps": 10
-            }
-          ]
-        },
-        {
-          "match": [
             "Plancha"
           ],
           "rest_seconds": 60,
@@ -2223,7 +2226,8 @@
             }
           ]
         }
-      ]
+      ],
+      "update": true
     }
   ]
 }
