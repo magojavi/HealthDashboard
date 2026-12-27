@@ -2103,9 +2103,11 @@
         },
         {
           "match": [
-            "Empuje de Cadera (Barra)",
-            "Hip Thrust (Barra)",
-            "Empuje de Cadera"
+            "Hip Thrust (Barbell)",
+            "Puente de Glúteos (Barra)",
+            "Elevación de Cadera (Barra)",
+            "Empuje de Cadera con Barra",
+            "Empuje de Cadera (Máquina)"
           ],
           "rest_seconds": 90,
           "notes": "Con squat pad, pausa 1 s arriba",
