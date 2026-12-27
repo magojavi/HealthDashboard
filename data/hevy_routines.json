@@ -1847,6 +1847,381 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Roche · Mamá y tía",
+      "notes": "30'. Muy suave: esfuerzo 5–6/10, deben sobrar 3–4 reps. 45 s de descanso. Respirar soltando aire al hacer fuerza. Parar si algo duele.",
+      "exercises": [
+        {
+          "match": [
+            "Sentadilla en Caja",
+            "Sentadilla (Peso Corporal)",
+            "Sentadilla Aérea",
+            "Sentadilla (Banda)"
+          ],
+          "rest_seconds": 45,
+          "notes": "Levantarse y sentarse de una silla, sin manos si se puede",
+          "sets": [
+            {
+              "reps": 10
+            },
+            {
+              "reps": 10
+            },
+            {
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "match": [
+            "Remo Sentado (Banda)",
+            "Remo Inclinado (Banda)"
+          ],
+          "rest_seconds": 45,
+          "notes": "Sentada, goma en los pies, espalda recta",
+          "sets": [
+            {
+              "reps": 12
+            },
+            {
+              "reps": 12
+            },
+            {
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Flexión Inclinada",
+            "Flexiones Inclinadas",
+            "Flexión en Pared",
+            "Flexiones"
+          ],
+          "rest_seconds": 45,
+          "notes": "Contra la pared",
+          "sets": [
+            {
+              "reps": 10
+            },
+            {
+              "reps": 10
+            },
+            {
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "match": [
+            "Puente de Glúteos",
+            "Puente de Glúteo",
+            "Puente de Glúteos con Una Pierna"
+          ],
+          "rest_seconds": 45,
+          "notes": "Con las dos piernas, en esterilla",
+          "sets": [
+            {
+              "reps": 12
+            },
+            {
+              "reps": 12
+            },
+            {
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Press de Hombros Sentado (Mancuerna)",
+            "Press de Hombros (Mancuerna)"
+          ],
+          "rest_seconds": 45,
+          "notes": "Sentada, mancuerna solo con mango",
+          "sets": [
+            {
+              "weight_kg": 2,
+              "reps": 10
+            },
+            {
+              "weight_kg": 2,
+              "reps": 10
+            },
+            {
+              "weight_kg": 2,
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "match": [
+            "Curl de Bíceps (Banda)",
+            "Curl Martillo (Banda)",
+            "Curl de Bíceps (Mancuerna)"
+          ],
+          "rest_seconds": 45,
+          "notes": "Con goma suave",
+          "sets": [
+            {
+              "reps": 12
+            },
+            {
+              "reps": 12
+            },
+            {
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Elevación de Gemelos de Pie",
+            "Elevación de Talones",
+            "Elevación de Gemelos de Pie (Máquina)"
+          ],
+          "rest_seconds": 45,
+          "notes": "Apoyada en una silla, lento",
+          "sets": [
+            {
+              "reps": 12
+            },
+            {
+              "reps": 12
+            },
+            {
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Press Balloof Con Banda",
+            "Press Pallof con cable"
+          ],
+          "rest_seconds": 45,
+          "notes": "De pie, goma anclada a una puerta, 10 por lado",
+          "sets": [
+            {
+              "reps": 10
+            },
+            {
+              "reps": 10
+            },
+            {
+              "reps": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Roche · Javi y Alex",
+      "notes": "~55'. Series normales, 75–90 s de descanso. Pesos de Javi; Alex: mancuerna 6–8 en cargada, KB 12 en goblet/swing, barra 20 kg en hip thrust, 8 kg en remo, zancada sin peso o 2×4 kg, plancha 30 s. Técnica antes que peso, nunca al fallo.",
+      "exercises": [
+        {
+          "match": [
+            "Cargada Y Press (presa Rusa)"
+          ],
+          "rest_seconds": 90,
+          "notes": "8 por lado",
+          "sets": [
+            {
+              "weight_kg": 14,
+              "reps": 8
+            },
+            {
+              "weight_kg": 14,
+              "reps": 8
+            },
+            {
+              "weight_kg": 14,
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "match": [
+            "Sentadilla Goblet"
+          ],
+          "rest_seconds": 90,
+          "notes": "",
+          "sets": [
+            {
+              "weight_kg": 22,
+              "reps": 10
+            },
+            {
+              "weight_kg": 22,
+              "reps": 10
+            },
+            {
+              "weight_kg": 22,
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "match": [
+            "Swing con Pesa Rusa"
+          ],
+          "rest_seconds": 75,
+          "notes": "Cadera, no brazos",
+          "sets": [
+            {
+              "weight_kg": 20,
+              "reps": 15
+            },
+            {
+              "weight_kg": 20,
+              "reps": 15
+            },
+            {
+              "weight_kg": 20,
+              "reps": 15
+            }
+          ]
+        },
+        {
+          "match": [
+            "Flexiones"
+          ],
+          "rest_seconds": 75,
+          "notes": "Alex: rodillas si hace falta",
+          "sets": [
+            {
+              "reps": 12
+            },
+            {
+              "reps": 12
+            },
+            {
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Empuje de Cadera (Barra)",
+            "Hip Thrust (Barra)",
+            "Empuje de Cadera"
+          ],
+          "rest_seconds": 90,
+          "notes": "Con squat pad, pausa 1 s arriba",
+          "sets": [
+            {
+              "weight_kg": 40,
+              "reps": 12
+            },
+            {
+              "weight_kg": 40,
+              "reps": 12
+            },
+            {
+              "weight_kg": 40,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Remo con Mancuerna"
+          ],
+          "rest_seconds": 75,
+          "notes": "10 por lado",
+          "sets": [
+            {
+              "weight_kg": 16,
+              "reps": 10
+            },
+            {
+              "weight_kg": 16,
+              "reps": 10
+            },
+            {
+              "weight_kg": 16,
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "match": [
+            "Zancada Invertida (Mancuerna)"
+          ],
+          "rest_seconds": 75,
+          "notes": "8 por pierna",
+          "sets": [
+            {
+              "weight_kg": 8,
+              "reps": 8
+            },
+            {
+              "weight_kg": 8,
+              "reps": 8
+            },
+            {
+              "weight_kg": 8,
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "match": [
+            "Tirón a la Cara (Banda)",
+            "Tirón a la Cara"
+          ],
+          "rest_seconds": 60,
+          "notes": "Con goma, sin encoger hombros",
+          "sets": [
+            {
+              "reps": 15
+            },
+            {
+              "reps": 15
+            },
+            {
+              "reps": 15
+            }
+          ]
+        },
+        {
+          "match": [
+            "Press Balloof Con Banda"
+          ],
+          "rest_seconds": 60,
+          "notes": "10 por lado",
+          "sets": [
+            {
+              "reps": 10
+            },
+            {
+              "reps": 10
+            },
+            {
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "match": [
+            "Plancha"
+          ],
+          "rest_seconds": 60,
+          "notes": "",
+          "sets": [
+            {
+              "duration_seconds": 45
+            },
+            {
+              "duration_seconds": 45
+            },
+            {
+              "duration_seconds": 45
+            }
+          ]
+        }
+      ]
     }
   ]
 }
