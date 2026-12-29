@@ -2232,6 +2232,163 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Roche · Despedida mamá y tía",
+      "notes": "35'. Tren superior + core; piernas descansan (agujetas). Antes: 5' de paseo suave y círculos de hombros. 3 series de cada ejercicio, 45 s de descanso, esfuerzo 5–6/10. Al final: 3' de estiramientos suaves de piernas.",
+      "exercises": [
+        {
+          "match": [
+            "Remo Sentado (Banda)"
+          ],
+          "rest_seconds": 45,
+          "notes": "Sentada, goma en los pies, juntar escápulas",
+          "sets": [
+            {
+              "reps": 12
+            },
+            {
+              "reps": 12
+            },
+            {
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Flexión Inclinada",
+            "Flexiones"
+          ],
+          "rest_seconds": 45,
+          "notes": "Contra la pared o la encimera",
+          "sets": [
+            {
+              "reps": 10
+            },
+            {
+              "reps": 10
+            },
+            {
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "match": [
+            "Press de Hombros Sentado (Mancuerna)"
+          ],
+          "rest_seconds": 45,
+          "notes": "Sentada, mancuerna ligera",
+          "sets": [
+            {
+              "weight_kg": 2,
+              "reps": 10
+            },
+            {
+              "weight_kg": 2,
+              "reps": 10
+            },
+            {
+              "weight_kg": 2,
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "match": [
+            "Tirón a la Cara (Banda)",
+            "Tirón a la Cara"
+          ],
+          "rest_seconds": 45,
+          "notes": "Goma anclada a la altura de la cara, codos altos",
+          "sets": [
+            {
+              "reps": 12
+            },
+            {
+              "reps": 12
+            },
+            {
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Curl de Bíceps (Banda)",
+            "Curl Martillo (Banda)"
+          ],
+          "rest_seconds": 45,
+          "notes": "De pie o sentada, lento",
+          "sets": [
+            {
+              "reps": 12
+            },
+            {
+              "reps": 12
+            },
+            {
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Elevación Lateral (Banda)"
+          ],
+          "rest_seconds": 45,
+          "notes": "Goma suave, solo hasta la altura de los hombros",
+          "sets": [
+            {
+              "reps": 10
+            },
+            {
+              "reps": 10
+            },
+            {
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "match": [
+            "Press Balloof Con Banda",
+            "Press Pallof con cable"
+          ],
+          "rest_seconds": 45,
+          "notes": "De pie, pies al ancho de cadera, 10 por lado",
+          "sets": [
+            {
+              "reps": 10
+            },
+            {
+              "reps": 10
+            },
+            {
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "match": [
+            "Dead Bug"
+          ],
+          "rest_seconds": 45,
+          "notes": "Tumbada boca arriba; si las piernas molestan, mover solo los brazos. 8 por lado",
+          "sets": [
+            {
+              "reps": 8
+            },
+            {
+              "reps": 8
+            },
+            {
+              "reps": 8
+            }
+          ]
+        }
+      ]
     }
   ]
 }
