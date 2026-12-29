@@ -2239,7 +2239,8 @@
       "exercises": [
         {
           "match": [
-            "Remo Sentado (Banda)"
+            "Remo Sentado (Banda)",
+            "Remo Inclinado (Banda)"
           ],
           "rest_seconds": 45,
           "notes": "Sentada, goma en los pies, juntar escápulas",
@@ -2276,7 +2277,8 @@
         },
         {
           "match": [
-            "Press de Hombros Sentado (Mancuerna)"
+            "Press de Hombros Sentado (Mancuerna)",
+            "Press de Hombros (Mancuerna)"
           ],
           "rest_seconds": 45,
           "notes": "Sentada, mancuerna ligera",
