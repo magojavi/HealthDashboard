@@ -2391,6 +2391,211 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Roche · KB por bloques",
+      "notes": "~50'. Series normales agrupadas por peso (24 → 20 → 16 → 12 → sin peso), 60 s de descanso. Calentamiento 5': movilidad + 1 serie ligera de goblet y swing con 12 kg. Si sobra tiempo: plancha 2×45 s.",
+      "exercises": [
+        {
+          "match": [
+            "Sentadilla Goblet"
+          ],
+          "rest_seconds": 60,
+          "notes": "24 kg",
+          "sets": [
+            {
+              "weight_kg": 24,
+              "reps": 10
+            },
+            {
+              "weight_kg": 24,
+              "reps": 10
+            },
+            {
+              "weight_kg": 24,
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "match": [
+            "Swing con Pesa Rusa"
+          ],
+          "rest_seconds": 60,
+          "notes": "20 kg. Cadera, no brazos",
+          "sets": [
+            {
+              "weight_kg": 20,
+              "reps": 15
+            },
+            {
+              "weight_kg": 20,
+              "reps": 15
+            },
+            {
+              "weight_kg": 20,
+              "reps": 15
+            }
+          ]
+        },
+        {
+          "match": [
+            "Remo con Pesa Rusa",
+            "Kettlebell Row",
+            "Remo Inclinado (Pesa Rusa)",
+            "Remo con Mancuerna"
+          ],
+          "rest_seconds": 60,
+          "notes": "20 kg, 10 por lado",
+          "sets": [
+            {
+              "weight_kg": 20,
+              "reps": 10
+            },
+            {
+              "weight_kg": 20,
+              "reps": 10
+            },
+            {
+              "weight_kg": 20,
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "match": [
+            "Zancada Inversa Goblet (Pesa Rusa)"
+          ],
+          "rest_seconds": 60,
+          "notes": "16 kg, 8 por pierna",
+          "sets": [
+            {
+              "weight_kg": 16,
+              "reps": 8
+            },
+            {
+              "weight_kg": 16,
+              "reps": 8
+            },
+            {
+              "weight_kg": 16,
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "match": [
+            "Cargada con Pesa Rusa",
+            "Kettlebell Clean",
+            "Cargada (Pesa Rusa)",
+            "Cargada Y Press (presa Rusa)"
+          ],
+          "rest_seconds": 60,
+          "notes": "16 kg, 8 por lado (solo cargada, sin press)",
+          "sets": [
+            {
+              "weight_kg": 16,
+              "reps": 8
+            },
+            {
+              "weight_kg": 16,
+              "reps": 8
+            },
+            {
+              "weight_kg": 16,
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "match": [
+            "Halo con pesa rusa"
+          ],
+          "rest_seconds": 60,
+          "notes": "12 kg",
+          "sets": [
+            {
+              "weight_kg": 12,
+              "reps": 10
+            },
+            {
+              "weight_kg": 12,
+              "reps": 10
+            },
+            {
+              "weight_kg": 12,
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "match": [
+            "Curl de Bíceps (Pesa Rusa)",
+            "Kettlebell Curl",
+            "Curl de Bíceps (Mancuerna)"
+          ],
+          "rest_seconds": 60,
+          "notes": "12 kg",
+          "sets": [
+            {
+              "weight_kg": 12,
+              "reps": 12
+            },
+            {
+              "weight_kg": 12,
+              "reps": 12
+            },
+            {
+              "weight_kg": 12,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Extensión de Tríceps por Encima de la Cabeza (Pesa Rusa)",
+            "Kettlebell Overhead Triceps Extension",
+            "Overhead Triceps Extension (Kettlebell)",
+            "Extensión de Tríceps por Encima de la Cabeza (Mancuerna)",
+            "Overhead Triceps Extension (Dumbbell)",
+            "Triceps Extension (Dumbbell)"
+          ],
+          "rest_seconds": 60,
+          "notes": "12 kg, con las dos manos",
+          "sets": [
+            {
+              "weight_kg": 12,
+              "reps": 12
+            },
+            {
+              "weight_kg": 12,
+              "reps": 12
+            },
+            {
+              "weight_kg": 12,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Flexiones"
+          ],
+          "rest_seconds": 60,
+          "notes": "",
+          "sets": [
+            {
+              "reps": 12
+            },
+            {
+              "reps": 12
+            },
+            {
+              "reps": 12
+            }
+          ]
+        }
+      ]
     }
   ]
 }
