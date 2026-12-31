@@ -33,10 +33,10 @@ jobs:
         run: |
           git config user.name "garmin-sync-bot"
           git config user.email "actions@users.noreply.github.com"
-          if git add -N data/activity_times.json data/activity_splits.json data/activity_km.json 2>/dev/null; git diff --quiet -- data/activities.json data/sleep.json data/activity_times.json data/activity_splits.json data/activity_km.json; then
+          if git add -N data/activity_times.json data/activity_splits.json data/activity_km.json data/activity_500m.json 2>/dev/null; git diff --quiet -- data/activities.json data/sleep.json data/activity_times.json data/activity_splits.json data/activity_km.json data/activity_500m.json; then
             echo "No changes to commit."
           else
-            git add data/activities.json data/sleep.json data/activity_times.json data/activity_splits.json data/activity_km.json
+            git add data/activities.json data/sleep.json data/activity_times.json data/activity_splits.json data/activity_km.json data/activity_500m.json
             git commit -m "Auto-sync Garmin data ($(date -u +%Y-%m-%d))"
             git push
           fi

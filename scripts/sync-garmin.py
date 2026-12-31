@@ -283,7 +283,10 @@ def fetch_splits(client, raw_ids, splits):
 KM_PATH = os.environ.get("ACTIVITY_KM_JSON_PATH", "data/activity_km.json")  # {activity_id: [[km, sec, avgHR, maxHR], ...]} from HR/distance streams
 
 
-def fetch_km_splits(client, raw_ids, kms, limit=5):
+HALF_PATH = os.environ.get("ACTIVITY_500M_JSON_PATH", "data/activity_500m.json")  # same format, 500 m segments
+
+
+def fetch_km_splits(client, raw_ids, kms, limit=5, step=1000):
     """Per-km splits computed from the activity's detail streams (independent of watch auto-lap)."""
     n = 0
     for aid in raw_ids[:limit]:
@@ -315,11 +318,11 @@ def fetch_km_splits(client, raw_ids, kms, limit=5):
         rows, km, t0, hrs = [], 1, 0.0, []
         for d, t, h in pts:
             if h: hrs.append(h)
-            if d >= km * 1000:
-                rows.append([km, round(t - t0, 1), int(round(sum(hrs) / len(hrs))) if hrs else None, int(max(hrs)) if hrs else None])
+            if d >= km * step:
+                rows.append([round(km * step / 1000, 2), round(t - t0, 1), int(round(sum(hrs) / len(hrs))) if hrs else None, int(max(hrs)) if hrs else None])
                 km += 1; t0 = t; hrs = []
         d, t, _ = pts[-1]
-        if d > (km - 1) * 1000 + 50:
+        if d > (km - 1) * step + 50:
             rows.append([round(d / 1000, 2), round(t - t0, 1), int(round(sum(hrs) / len(hrs))) if hrs else None, int(max(hrs)) if hrs else None])
         kms[key] = rows; n += 1
     return n
@@ -347,6 +350,8 @@ def main():
     print(f"Splits: {fetch_splits(client, run_ids, splits)} activity(ies) updated")
     kms = load_json(KM_PATH, {})
     print(f"Km splits: {fetch_km_splits(client, run_ids, kms)} activity(ies) updated")
+    halves = load_json(HALF_PATH, {})
+    print(f"500 m splits: {fetch_km_splits(client, run_ids, halves, step=500)} activity(ies) updated")
 
     print(f"Fetching sleep data for the last {SLEEP_LOOKBACK_DAYS} days...")
     new_sleep = fetch_recent_sleep(client)
@@ -366,6 +371,7 @@ def main():
     save_json(TIMES_PATH, dict(sorted(times.items())))
     save_json(SPLITS_PATH, dict(sorted(splits.items())))
     save_json(KM_PATH, dict(sorted(kms.items())))
+    save_json(HALF_PATH, dict(sorted(halves.items())))
     print("Done.")
 
 
