@@ -280,6 +280,51 @@ def fetch_splits(client, raw_ids, splits):
     return n
 
 
+KM_PATH = os.environ.get("ACTIVITY_KM_JSON_PATH", "data/activity_km.json")  # {activity_id: [[km, sec, avgHR, maxHR], ...]} from HR/distance streams
+
+
+def fetch_km_splits(client, raw_ids, kms, limit=5):
+    """Per-km splits computed from the activity's detail streams (independent of watch auto-lap)."""
+    n = 0
+    for aid in raw_ids[:limit]:
+        key = str(aid)
+        if key in kms and any(r[2] for r in kms[key]):
+            continue
+        try:
+            det = client.get_activity_details(aid, maxchart=4000) or {}
+        except Exception as e:
+            print(f"  details {aid}: {e}", file=sys.stderr)
+            continue
+        desc = {d.get("key"): d.get("metricsIndex") for d in det.get("metricDescriptors") or []}
+        i_d, i_t, i_h = desc.get("sumDistance"), desc.get("sumDuration") or desc.get("sumElapsedDuration"), desc.get("directHeartRate")
+        if i_d is None or i_t is None:
+            continue
+        pts = []
+        for m in det.get("activityDetailMetrics") or []:
+            v = m.get("metrics") or []
+            try:
+                d, t = v[i_d], v[i_t]
+            except IndexError:
+                continue
+            if d is None or t is None:
+                continue
+            h = v[i_h] if i_h is not None and i_h < len(v) else None
+            pts.append((d, t, h))
+        if not pts:
+            continue
+        rows, km, t0, hrs = [], 1, 0.0, []
+        for d, t, h in pts:
+            if h: hrs.append(h)
+            if d >= km * 1000:
+                rows.append([km, round(t - t0, 1), int(round(sum(hrs) / len(hrs))) if hrs else None, int(max(hrs)) if hrs else None])
+                km += 1; t0 = t; hrs = []
+        d, t, _ = pts[-1]
+        if d > (km - 1) * 1000 + 50:
+            rows.append([round(d / 1000, 2), round(t - t0, 1), int(round(sum(hrs) / len(hrs))) if hrs else None, int(max(hrs)) if hrs else None])
+        kms[key] = rows; n += 1
+    return n
+
+
 def main():
     email = os.environ.get("GARMIN_EMAIL")
     password = os.environ.get("GARMIN_PASSWORD")
@@ -300,6 +345,8 @@ def main():
     splits = load_json(SPLITS_PATH, {})
     run_ids = [r[19] for r in new_activities if r[1] == "run" and r[19]][:15]
     print(f"Splits: {fetch_splits(client, run_ids, splits)} activity(ies) updated")
+    kms = load_json(KM_PATH, {})
+    print(f"Km splits: {fetch_km_splits(client, run_ids, kms)} activity(ies) updated")
 
     print(f"Fetching sleep data for the last {SLEEP_LOOKBACK_DAYS} days...")
     new_sleep = fetch_recent_sleep(client)
@@ -318,6 +365,7 @@ def main():
     save_json(SLEEP_PATH, merged_sleep)
     save_json(TIMES_PATH, dict(sorted(times.items())))
     save_json(SPLITS_PATH, dict(sorted(splits.items())))
+    save_json(KM_PATH, dict(sorted(kms.items())))
     print("Done.")
 
 
