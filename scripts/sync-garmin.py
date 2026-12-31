@@ -46,6 +46,8 @@ from garminconnect import Garmin
 ACTIVITIES_PATH = os.environ.get("ACTIVITIES_JSON_PATH", "data/activities.json")
 SLEEP_PATH = os.environ.get("SLEEP_JSON_PATH", "data/sleep.json")
 TIMES_PATH = os.environ.get("ACTIVITY_TIMES_JSON_PATH", "data/activity_times.json")  # {activity_id: startTimeLocal}
+SPLITS_PATH = os.environ.get("ACTIVITY_SPLITS_JSON_PATH", "data/activity_splits.json")  # {activity_id: [[km, sec, avgHR, maxHR, cadence, elevGain], ...]}
+SPLITS_TYPES = {"running", "trail_running", "treadmill_running", "track_running", "street_running"}
 
 ACTIVITY_LOOKBACK_COUNT = 60   # most recent N activities to re-check each run
 SLEEP_LOOKBACK_DAYS = 10       # re-check sleep for the last N days each run
@@ -251,6 +253,33 @@ def merge_sleep(existing, new_rows):
     return merged, added, updated
 
 
+def fetch_splits(client, raw_ids, splits):
+    """Per-lap data (auto-lap, usually 1 km) for recent runs not yet stored, or stored without HR."""
+    n = 0
+    for aid in raw_ids:
+        key = str(aid)
+        if key in splits and any(l[2] for l in splits[key]):
+            continue
+        try:
+            data = client.get_activity_splits(aid) or {}
+        except Exception as e:
+            print(f"  splits {aid}: {e}", file=sys.stderr)
+            continue
+        laps = []
+        for l in data.get("lapDTOs") or []:
+            dist = l.get("distance") or 0
+            dur = l.get("duration") or l.get("movingDuration") or 0
+            hr = l.get("averageHR"); mhr = l.get("maxHR")
+            cad = l.get("averageRunCadence") or l.get("averageRunningCadenceInStepsPerMinute")
+            laps.append([round(dist / 1000, 3), round(dur, 1),
+                         int(round(hr)) if hr else None, int(round(mhr)) if mhr else None,
+                         round(cad, 1) if cad else None,
+                         int(round(l["elevationGain"])) if l.get("elevationGain") else None])
+        if laps:
+            splits[key] = laps; n += 1
+    return n
+
+
 def main():
     email = os.environ.get("GARMIN_EMAIL")
     password = os.environ.get("GARMIN_PASSWORD")
@@ -268,6 +297,10 @@ def main():
     new_activities = fetch_recent_activities(client, times)
     print(f"  fetched {len(new_activities)} activities")
 
+    splits = load_json(SPLITS_PATH, {})
+    run_ids = [r[19] for r in new_activities if r[1] == "run" and r[19]][:15]
+    print(f"Splits: {fetch_splits(client, run_ids, splits)} activity(ies) updated")
+
     print(f"Fetching sleep data for the last {SLEEP_LOOKBACK_DAYS} days...")
     new_sleep = fetch_recent_sleep(client)
     print(f"  fetched {len(new_sleep)} nights of sleep data")
@@ -284,6 +317,7 @@ def main():
     save_json(ACTIVITIES_PATH, merged_activities)
     save_json(SLEEP_PATH, merged_sleep)
     save_json(TIMES_PATH, dict(sorted(times.items())))
+    save_json(SPLITS_PATH, dict(sorted(splits.items())))
     print("Done.")
 
 
