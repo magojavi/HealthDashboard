@@ -2599,60 +2599,16 @@
     },
     {
       "title": "Madrid v2",
-      "notes": "~60'. 10 ejercicios × 3 series normales (sin superseries). Compuestos primero, kettlebell incluida. Calentamiento 5': bici o remo suave + 1 serie ligera de goblet.",
+      "update": true,
+      "notes": "~55'. Sin cadera (molestia flexor/ingle derecha): tren superior + máquinas de rodilla. 10 ejercicios × 3 series normales. Si algo molesta en la cadera, quitarlo.",
       "exercises": [
-        {
-          "match": [
-            "Sentadilla Goblet (Pesa Rusa)",
-            "Sentadilla Goblet",
-            "Goblet Squat"
-          ],
-          "rest_seconds": 90,
-          "notes": "KB o mancuerna, bajar profundo",
-          "sets": [
-            {
-              "weight_kg": 28,
-              "reps": 10
-            },
-            {
-              "weight_kg": 28,
-              "reps": 10
-            },
-            {
-              "weight_kg": 28,
-              "reps": 10
-            }
-          ]
-        },
-        {
-          "match": [
-            "Swing con Pesa Rusa",
-            "Kettlebell Swing"
-          ],
-          "rest_seconds": 60,
-          "notes": "Cadera explosiva, brazos sueltos",
-          "sets": [
-            {
-              "weight_kg": 20,
-              "reps": 15
-            },
-            {
-              "weight_kg": 20,
-              "reps": 15
-            },
-            {
-              "weight_kg": 20,
-              "reps": 15
-            }
-          ]
-        },
         {
           "match": [
             "Press de Banca (Mancuerna)",
             "Bench Press (Dumbbell)"
           ],
           "rest_seconds": 90,
-          "notes": "Banco plano",
+          "notes": "Banco plano, pies apoyados sin arquear",
           "sets": [
             {
               "weight_kg": 20,
@@ -2671,11 +2627,10 @@
         {
           "match": [
             "Jalón al Pecho (Cable)",
-            "Lat Pulldown (Cable)",
-            "Jalón al Pecho (Máquina)"
+            "Lat Pulldown (Cable)"
           ],
           "rest_seconds": 75,
-          "notes": "Con cable, al pecho, sin balanceo",
+          "notes": "Con cable, sin balanceo",
           "sets": [
             {
               "weight_kg": 60,
@@ -2688,40 +2643,16 @@
             {
               "weight_kg": 60,
               "reps": 10
-            }
-          ]
-        },
-        {
-          "match": [
-            "Hip Thrust (Machine)",
-            "Empuje de Cadera (Máquina)",
-            "Hip Thrust (Barbell)"
-          ],
-          "rest_seconds": 90,
-          "notes": "Pausa 1 s arriba",
-          "sets": [
-            {
-              "weight_kg": 45,
-              "reps": 12
-            },
-            {
-              "weight_kg": 45,
-              "reps": 12
-            },
-            {
-              "weight_kg": 45,
-              "reps": 12
             }
           ]
         },
         {
           "match": [
             "Remo Sentado (Máquina)",
-            "Seated Cable Row - V Grip (Cable)",
-            "Remo Iso-Lateral"
+            "Seated Row (Machine)"
           ],
           "rest_seconds": 75,
-          "notes": "Juntar escápulas",
+          "notes": "Pecho apoyado si la máquina lo permite",
           "sets": [
             {
               "weight_kg": 50,
@@ -2739,44 +2670,90 @@
         },
         {
           "match": [
-            "Zancada Invertida (Mancuerna)",
-            "Reverse Lunge (Dumbbell)"
+            "Extensión de Pierna",
+            "Leg Extension (Machine)"
           ],
           "rest_seconds": 75,
-          "notes": "8 por pierna",
+          "notes": "Solo rodilla",
           "sets": [
             {
-              "weight_kg": 12,
-              "reps": 8
+              "weight_kg": 65,
+              "reps": 12
             },
             {
-              "weight_kg": 12,
-              "reps": 8
+              "weight_kg": 65,
+              "reps": 12
             },
             {
-              "weight_kg": 12,
-              "reps": 8
+              "weight_kg": 65,
+              "reps": 12
             }
           ]
         },
         {
           "match": [
-            "Cargada Y Press (presa Rusa)"
+            "Curl de Piernas Acostado (Máquina)",
+            "Lying Leg Curl (Machine)"
+          ],
+          "rest_seconds": 75,
+          "notes": "Si molesta tumbado boca abajo, quitarlo",
+          "sets": [
+            {
+              "weight_kg": 50,
+              "reps": 12
+            },
+            {
+              "weight_kg": 50,
+              "reps": 12
+            },
+            {
+              "weight_kg": 50,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Elevación Lateral (Máquina)",
+            "Lateral Raise (Machine)"
           ],
           "rest_seconds": 60,
-          "notes": "8 por lado, KB 12–14",
+          "notes": "",
           "sets": [
             {
-              "weight_kg": 14,
-              "reps": 8
+              "weight_kg": 40,
+              "reps": 12
             },
             {
-              "weight_kg": 14,
-              "reps": 8
+              "weight_kg": 40,
+              "reps": 12
             },
             {
-              "weight_kg": 14,
-              "reps": 8
+              "weight_kg": 40,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
+            "Face Pull",
+            "Face Pull (Cable)",
+            "Tirón a la Cara"
+          ],
+          "rest_seconds": 60,
+          "notes": "Codos altos",
+          "sets": [
+            {
+              "weight_kg": 15,
+              "reps": 15
+            },
+            {
+              "weight_kg": 15,
+              "reps": 15
+            },
+            {
+              "weight_kg": 15,
+              "reps": 15
             }
           ]
         },
@@ -2803,11 +2780,33 @@
         },
         {
           "match": [
+            "Extensión de tríceps por encima de la cabeza (cable)",
+            "Overhead Triceps Extension (Cable)"
+          ],
+          "rest_seconds": 60,
+          "notes": "",
+          "sets": [
+            {
+              "weight_kg": 30,
+              "reps": 12
+            },
+            {
+              "weight_kg": 30,
+              "reps": 12
+            },
+            {
+              "weight_kg": 30,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "match": [
             "Press Pallof con cable",
             "Cable Core Pallof Press"
           ],
           "rest_seconds": 60,
-          "notes": "10 por lado",
+          "notes": "10 por lado; si tira en la zona, quitarlo",
           "sets": [
             {
               "weight_kg": 12,
